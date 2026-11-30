@@ -1,0 +1,5 @@
+﻿tag,size,crop,ls,seed,batch,lr,best_val_macro_f1,best_epoch,epochs_run,sec_per_epoch_median,total_min,why
+e12_base_s42,224,False,0.0,42,32,0.0001,0.9471,13,15,34.0,8.5,"출발점 (9단계 최종 설정, Legion에서 학습)"
+e12_crop,224,True,0.0,42,32,0.0001,0.9442,11,15,37.0,9.3,"클래스답지 않은 비율·잘린 사진에서 오류 집중 (10-4b, 11-3)"
+e12_base_s0,224,False,0.0,0,32,0.0001,0.9443,13,15,34.1,8.5,출발점 seed 변동폭 측정
+e12_base_s1,224,False,0.0,1,32,0.0001,0.9457,14,15,35.0,8.8,출발점 seed 변동폭 측정
