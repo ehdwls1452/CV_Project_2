@@ -1,0 +1,9 @@
+{
+  "tag": "stage2_320",
+  "img_size": 320,
+  "lr": 3e-05,
+  "best_epoch": 12,
+  "best_val_macro_f1": 0.9743,
+  "epochs_run": 17,
+  "total_min": 16.3
+}
