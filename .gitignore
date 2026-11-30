@@ -13,3 +13,5 @@ __pycache__/
 
 # API 키 (절대 업로드 금지)
 .env
+
+*.zip
