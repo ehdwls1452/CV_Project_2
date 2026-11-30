@@ -1,0 +1,14 @@
+{
+  "tag": "smoke_cos",
+  "strategy": "partial_ft",
+  "best_epoch": 2,
+  "best_val_macro_f1": 0.9282,
+  "epochs_run": 2,
+  "total_min": 3.0,
+  "lr": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 32,
+  "max_epochs": 2,
+  "patience": 5,
+  "device": "mps"
+}
