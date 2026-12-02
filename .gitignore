@@ -1,0 +1,13 @@
+# 가상환경 (uv sync로 다시 만들 수 있음)
+.venv/
+
+# 데이터·가중치 (용량이 커서 README에 받는 방법만 안내)
+data/
+models/*.pth
+
+# API 키 (절대 업로드 금지)
+.env
+
+# 자동 생성 파일
+__pycache__/
+.ipynb_checkpoints/
