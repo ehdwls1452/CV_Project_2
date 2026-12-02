@@ -1,0 +1,17 @@
+{
+  "tag": "e12_ep30_s42",
+  "best_val_macro_f1": 0.9468090446779552,
+  "best_epoch": 26,
+  "config": {
+    "strategy": "full_ft",
+    "lr": 0.0001,
+    "max_epochs": 30,
+    "patience": 30,
+    "scheduler": "cosine",
+    "size": 224,
+    "crop": false,
+    "ls": 0.0,
+    "seed": 42,
+    "batch": 32
+  }
+}
