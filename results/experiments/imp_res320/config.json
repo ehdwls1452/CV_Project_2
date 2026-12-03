@@ -1,0 +1,20 @@
+{
+  "strategy": "full_ft",
+  "epochs": 30,
+  "lr": 0.0001,
+  "optimizer": "adamw",
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "patience": 99,
+  "seed": 42,
+  "pad_color": [
+    255,
+    255,
+    255
+  ],
+  "hflip": true,
+  "img_size": 320,
+  "crop_scale": null,
+  "name": "imp_res320"
+}

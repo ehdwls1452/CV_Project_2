@@ -14,5 +14,7 @@
     255
   ],
   "hflip": true,
+  "img_size": 224,
+  "crop_scale": null,
   "name": "smoke_scratch"
 }

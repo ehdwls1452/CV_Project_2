@@ -42,8 +42,28 @@ class ResizePad:
         return f"ResizePad(size={self.size}, color={self.color})"
 
 
-def build_transforms(train, pad_color=PAD_COLOR, hflip=True):
-    t = [ResizePad(IMG_SIZE, pad_color)]
+class RandomCropKeepAspect:
+    """[개선 실험 B] 원본 종횡비를 유지한 채 면적의 scale 비율만큼 임의 위치를 잘라낸다 (train 전용).
+    가로·세로를 같은 비율(√s)로 줄이므로 옷의 모양(비율)은 바뀌지 않고, '일부만 보이는 사진'만 만들어진다."""
+    def __init__(self, scale=(0.6, 1.0)):
+        self.scale = tuple(scale)
+
+    def __call__(self, img):
+        s = random.uniform(*self.scale)
+        w, h = img.size
+        cw, ch = max(1, round(w * s ** 0.5)), max(1, round(h * s ** 0.5))
+        x, y = random.randint(0, w - cw), random.randint(0, h - ch)
+        return img.crop((x, y, x + cw, y + ch))
+
+    def __repr__(self):
+        return f"RandomCropKeepAspect(scale={self.scale})"
+
+
+def build_transforms(train, pad_color=PAD_COLOR, hflip=True, img_size=IMG_SIZE, crop_scale=None):
+    t = []
+    if train and crop_scale is not None:
+        t.append(RandomCropKeepAspect(crop_scale))               # [개선 실험 B] 증강은 train에만
+    t.append(ResizePad(img_size, pad_color))                     # [개선 실험 A] 해상도 (기본 224)
     if train and hflip:
         t.append(transforms.RandomHorizontalFlip(p=0.5))      # 증강은 train에만
     t += [transforms.ToTensor(), transforms.Normalize(IMAGENET_MEAN, IMAGENET_STD)]
@@ -82,12 +102,12 @@ def _worker_init(worker_id):
 
 
 def build_dataloaders(meta, data_dir, batch_size=64, num_workers=4, seed=42,
-                      pad_color=PAD_COLOR, hflip=True):
+                      pad_color=PAD_COLOR, hflip=True, img_size=IMG_SIZE, crop_scale=None):
     loaders = {}
     for split in ["train", "val", "test"]:
         df = meta[meta["split"] == split].reset_index(drop=True)
         is_train = split == "train"
-        ds = FashionDataset(df, data_dir, build_transforms(is_train, pad_color, hflip))
+        ds = FashionDataset(df, data_dir, build_transforms(is_train, pad_color, hflip, img_size, crop_scale))
         g = torch.Generator()
         g.manual_seed(seed)
         loaders[split] = DataLoader(

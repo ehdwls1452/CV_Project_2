@@ -1,0 +1,39 @@
+﻿ID,그룹,정답,모델 예측,모델 확신도,VLM 판단,VLM 2순위,VLM 확신,비교,보이는 옷,주된 옷,형태,소매,앞트임,길이,다리,애매한 이유
+V00,오분류: top→jacket,top,jacket,1.0,jacket,top,높음,모델 예측과 일치,"jacket, blouse, skirt",jacket,일부만 보임,긴소매,앞트임(열림),엉덩이,해당 없음,
+V01,오분류: top→jacket,top,jacket,1.0,jacket,top,중간,모델 예측과 일치,"jacket, pants",jacket,일부만 보임,긴소매,앞트임(열림),허벅지,해당 없음,"가볍고 드레이프감 있는 구조로, 긴 오픈 top 또는 cardigan으로도 해석할 수 있습니다."
+V02,오분류: top→jacket,top,jacket,1.0,jacket,top,중간,모델 예측과 일치,"cardigan, scarf, top",cardigan,일부만 보임,긴소매,앞트임(열림),허벅지,해당 없음,"주요 garment는 앞이 트인 니트 cardigan이며, top으로도 분류할 수 있습니다."
+V03,오분류: top→jacket,top,jacket,0.98,jacket,top,높음,모델 예측과 일치,"jacket, pants",jacket,일부만 보임,긴소매,안 보임,엉덩이,다리 2개로 나뉨,구조적인 지퍼 뒷면의 페플럼 garment는 긴소매 top일 수도 있습니다.
+V04,오분류: top→jacket,top,jacket,0.89,top,jacket,중간,정답 라벨과 일치,"top, pants",top,일부만 보임,반소매,앞트임(열림),엉덩이,해당 없음,"여유로운 앞트임 스타일로, 가벼운 cardigan 또는 jacket일 수도 있습니다."
+V05,오분류: top→jacket,top,jacket,0.88,top,jacket,중간,정답 라벨과 일치,top,top,일부만 보임,반소매,안 보임,엉덩이,해당 없음,"구조적인 솔기와 헐렁한 아우터 같은 형태를 지녔지만, 앞쪽이 명확하게 트여 있는지는 보이지 않습니다."
+V06,오분류: jacket→top,jacket,top,1.0,top,jacket,높음,모델 예측과 일치,top,top,일부만 보임,긴소매,안 보임,엉덩이,해당 없음,뒷면 모습 때문에 앞쪽 여밈이 가려져 있어 jacket 스타일의 top일 가능성도 있습니다.
+V07,오분류: jacket→top,jacket,top,1.0,top,jacket,중간,모델 예측과 일치,top,top,일부만 보임,긴소매,앞이 닫힘,엉덩이,해당 없음,"구조적인 칼라와 앞 여밈 때문에 jacket처럼 보이지만, top으로 보입니다."
+V08,오분류: jacket→top,jacket,top,1.0,jacket,top,중간,정답 라벨과 일치,"sleeveless vest, white underlayer",sleeveless vest,전체 보임,민소매,앞트임(열림),허벅지,해당 없음,"긴 민소매 오픈 프런트 vest로, top으로도 분류할 수 있습니다."
+V09,오분류: jacket→top,jacket,top,0.99,jacket,top,높음,정답 라벨과 일치,"vest, long-sleeve top",vest,일부만 보임,민소매,앞이 닫힘,엉덩이,해당 없음,주요 garment는 긴소매 top 위에 레이어드한 민소매 지퍼 앞여밈 vest입니다.
+V10,오분류: jacket→top,jacket,top,0.98,top,jacket,중간,모델 예측과 일치,"top, pants",top,일부만 보임,긴소매,앞이 닫힘,엉덩이,해당 없음,"구조적인 가죽 소매와 패널 디테일이 jacket과 비슷하지만, garment는 앞이 여밈 없이 막힌 풀오버 top으로 보입니다."
+V11,오분류: jacket→top,jacket,top,0.98,jacket,top,높음,정답 라벨과 일치,"jacket, top, pants",jacket,일부만 보임,긴소매,앞트임(열림),엉덩이,해당 없음,
+V12,오분류: top→dress,top,dress,1.0,dress,top,높음,모델 예측과 일치,dress,dress,전체 보임,긴소매,앞이 닫힘,무릎 이상,해당 없음,
+V13,오분류: top→dress,top,dress,1.0,dress,top,높음,모델 예측과 일치,dress,dress,전체 보임,긴소매,앞이 닫힘,허벅지,해당 없음,"셔츠 같은 칼라와 단추 플래킷이 있지만, 허벅지까지 내려와 dress처럼 보입니다."
+V14,오분류: top→dress,top,dress,1.0,dress,top,높음,모델 예측과 일치,dress,dress,일부만 보임,긴소매,앞이 닫힘,안 보임,해당 없음,"밑단은 화면에서 잘려 보이지 않지만, 어울리는 개더 디테일의 하단 부분으로 보아 원피스 dress인 것을 시사합니다."
+V15,오분류: top→dress,top,dress,1.0,dress,top,높음,모델 예측과 일치,dress,dress,전체 보임,민소매,앞이 닫힘,무릎 이상,해당 없음,
+V16,오분류: top→dress,top,dress,0.99,dress,top,중간,모델 예측과 일치,dress,dress,일부만 보임,민소매,앞이 닫힘,무릎 이상,해당 없음,아래쪽 가장자리가 잘려 있어 dress인지 긴 top인지 명확하지 않습니다.
+V17,오분류: top→dress,top,dress,0.99,dress,top,높음,모델 예측과 일치,dress,dress,전체 보임,민소매,안 보임,무릎 이상,해당 없음,
+V18,오분류: pants→skirt,pants,skirt,1.0,pants,skirt,높음,정답 라벨과 일치,pants,pants,일부만 보임,안 보임,안 보임,안 보임,통으로 이어짐,"허리밴드와 상단 부분만 보이므로, 아래쪽 실루엣은 화면에서 잘려 나갔습니다."
+V19,오분류: pants→skirt,pants,skirt,0.99,pants,없음,높음,정답 라벨과 일치,pants,pants,전체 보임,안 보임,안 보임,무릎 이상,다리 2개로 나뉨,
+V20,오분류: pants→skirt,pants,skirt,0.99,pants,skirt,높음,정답 라벨과 일치,pants,pants,근접(원단·디테일만),안 보임,안 보임,안 보임,해당 없음,짙은 데님 허리밴드와 포켓의 클로즈업만 보입니다.
+V21,오분류: pants→skirt,pants,skirt,0.93,pants,skirt,높음,정답 라벨과 일치,"pants, top",pants,전체 보임,안 보임,안 보임,무릎 이상,다리 2개로 나뉨,매우 넓은 바지통과 드레이프감 때문에 pants가 skirt처럼 보입니다.
+V22,오분류: pants→skirt,pants,skirt,0.93,skirt,pants,높음,모델 예측과 일치,skirt,skirt,전체 보임,안 보임,안 보임,무릎 이상,해당 없음,"길고 곧은 실루엣은 와이드 레그 pants처럼 보일 수 있지만, 다리 사이의 분리가 보이지 않습니다."
+V23,오분류: pants→skirt,pants,skirt,0.92,pants,dress,중간,정답 라벨과 일치,"pants, top",pants,일부만 보임,긴소매,안 보임,무릎 이상,다리 2개로 나뉨,상단 garment와 허리 부분이 잘려 있어 전체적인 outfit 구조가 명확하지 않습니다.
+V24,오분류: 기타,dress,top,1.0,dress,top,중간,정답 라벨과 일치,dress,dress,일부만 보임,민소매,앞이 닫힘,안 보임,해당 없음,"몸통 부분에서 이미지가 잘려 garment의 전체 길이가 보이지 않으며, top일 수도 있습니다."
+V25,오분류: 기타,jacket,skirt,1.0,jacket,top,중간,정답 라벨과 일치,jacket,jacket,근접(원단·디테일만),안 보임,앞이 닫힘,안 보임,해당 없음,지퍼가 달린 꽃무늬 부분의 클로즈업만 보입니다.
+V26,오분류: 기타,top,skirt,1.0,판단 보류,top,낮음,VLM 판단 보류,dress,dress,근접(원단·디테일만),안 보임,안 보임,안 보임,해당 없음,"꽃무늬 원단의 클로즈업만 보이며, 카테고리를 확실히 식별할 만큼 garment 형태가 충분히 드러나지 않습니다."
+V27,오분류: 기타,dress,top,1.0,판단 보류,top,중간,VLM 판단 보류,"top, pants",top,일부만 보임,민소매,안 보임,허리,해당 없음,"이미지에는 흰색 홀터 스타일의 상단 garment 뒷모습 일부와 검은색 하단 garment가 보이며, 원피스 스타일의 의상일 가능성이 있습니다."
+V28,정답: dress,dress,dress,1.0,dress,top,높음,정답 라벨과 일치,dress,dress,전체 보임,반소매,앞이 닫힘,무릎 이상,해당 없음,
+V29,정답: dress,dress,dress,1.0,dress,없음,높음,정답 라벨과 일치,dress,dress,일부만 보임,민소매,앞이 닫힘,무릎 이상,해당 없음,
+V30,정답: jacket,jacket,jacket,1.0,jacket,top,높음,정답 라벨과 일치,jacket,jacket,전체 보임,긴소매,앞이 닫힘,엉덩이,해당 없음,
+V31,정답: jacket,jacket,jacket,1.0,jacket,없음,높음,정답 라벨과 일치,blazer,blazer,전체 보임,긴소매,앞이 닫힘,엉덩이,해당 없음,
+V32,정답: pants,pants,pants,1.0,pants,없음,높음,정답 라벨과 일치,pants,pants,일부만 보임,안 보임,안 보임,무릎 이상,다리 2개로 나뉨,
+V33,정답: pants,pants,pants,1.0,pants,없음,높음,정답 라벨과 일치,pants,pants,전체 보임,안 보임,안 보임,무릎 이상,다리 2개로 나뉨,
+V34,정답: skirt,skirt,skirt,1.0,skirt,없음,높음,정답 라벨과 일치,skirt,skirt,전체 보임,안 보임,안 보임,허벅지,통으로 이어짐,
+V35,정답: skirt,skirt,skirt,1.0,skirt,top,높음,정답 라벨과 일치,"skirt, top",skirt,전체 보임,안 보임,안 보임,무릎 이상,통으로 이어짐,
+V36,정답: top,top,top,1.0,top,dress,높음,정답 라벨과 일치,"top, pants",top,일부만 보임,민소매,앞이 닫힘,엉덩이,해당 없음,"여유롭고 긴 실루엣은 짧은 dress처럼 보일 수 있지만, 아래에 보이는 pants로 보아 top입니다."
+V37,정답: top,top,top,1.0,top,없음,높음,정답 라벨과 일치,top,top,전체 보임,반소매,앞이 닫힘,엉덩이,해당 없음,
