@@ -1,0 +1,28 @@
+{
+  "name": "pft_base",
+  "strategy": "partial_ft",
+  "lr": 0.0001,
+  "optimizer": "adamw",
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "pad_color": [
+    255,
+    255,
+    255
+  ],
+  "hflip": true,
+  "best_epoch": 8,
+  "best_val_f1": 0.9347330161816684,
+  "best_val_acc": 0.9349593495934959,
+  "best_val_loss": 0.252254071360958,
+  "epochs_run": 30,
+  "stopped_early": false,
+  "avg_epoch_sec": 5.2945440451304115,
+  "total_min": 2.651564836502075,
+  "total_params": 11179077,
+  "trainable_params": 8396293,
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128"
+}
