@@ -12,7 +12,7 @@ from torchvision import transforms
 IMG_SIZE = 224
 IMAGENET_MEAN = (0.485, 0.456, 0.406)
 IMAGENET_STD = (0.229, 0.224, 0.225)
-PAD_COLOR = tuple(int(round(m * 255)) for m in IMAGENET_MEAN)   # (124, 116, 104)
+PAD_COLOR = (255, 255, 255)        # 흰색: padding 쪽 테두리의 87%가 흰 배경 (02_preprocessing 1장 측정)
 CLASS_NAMES = ["dress", "jacket", "pants", "skirt", "top"]       # target_id 0~4 순서
 
 
