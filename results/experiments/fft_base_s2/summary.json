@@ -1,0 +1,32 @@
+{
+  "name": "fft_base_s2",
+  "strategy": "full_ft",
+  "lr": 0.0001,
+  "optimizer": "adamw",
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "pad_color": [
+    255,
+    255,
+    255
+  ],
+  "hflip": true,
+  "img_size": 224,
+  "crop_scale": null,
+  "label_smoothing": 0.0,
+  "seed": 2,
+  "best_epoch": 22,
+  "best_val_f1": 0.9423081613426207,
+  "best_val_acc": 0.9425087108013938,
+  "best_val_loss": 0.2617291418681923,
+  "epochs_run": 30,
+  "stopped_early": false,
+  "avg_epoch_sec": 9.552700797716776,
+  "total_min": 4.784485638141632,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128"
+}

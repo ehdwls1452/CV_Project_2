@@ -1,0 +1,32 @@
+{
+  "name": "imp_res320_lr3e-4",
+  "strategy": "full_ft",
+  "lr": 0.0003,
+  "optimizer": "adamw",
+  "weight_decay": 0.0001,
+  "scheduler": "cosine",
+  "batch_size": 64,
+  "pad_color": [
+    255,
+    255,
+    255
+  ],
+  "hflip": true,
+  "img_size": 320,
+  "crop_scale": null,
+  "label_smoothing": 0.0,
+  "seed": 42,
+  "best_epoch": 20,
+  "best_val_f1": 0.9475357064155044,
+  "best_val_acc": 0.9477351916376306,
+  "best_val_loss": 0.2387024226937006,
+  "epochs_run": 30,
+  "stopped_early": false,
+  "avg_epoch_sec": 17.821748113632204,
+  "total_min": 8.921613260110218,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "weights": "ResNet18_Weights.IMAGENET1K_V1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch": "2.11.0+cu128"
+}
