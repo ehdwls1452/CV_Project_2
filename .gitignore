@@ -11,3 +11,6 @@ models/*.pth
 # 자동 생성 파일
 __pycache__/
 .ipynb_checkpoints/
+
+# 실험별 모델 가중치
+results/**/*.pth
