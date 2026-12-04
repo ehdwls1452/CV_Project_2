@@ -1,0 +1,22 @@
+{
+  "strategy": "scratch",
+  "run_mode": "full",
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 64,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "max_epochs": 30,
+  "patience": 5,
+  "total_params": 11179077,
+  "trainable_params": 11179077,
+  "best_epoch": 7,
+  "stopped_epoch": 12,
+  "best_val_macro_f1": 0.8596501304308306,
+  "best_val_acc": 0.8606271777003485,
+  "train_loss_at_best": 0.32617381303212206,
+  "val_loss_at_best": 0.40408746446466615,
+  "mean_epoch_sec": 29.091402292251587,
+  "total_time_min": 5.822671230634054,
+  "device": "cuda"
+}

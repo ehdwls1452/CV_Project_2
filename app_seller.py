@@ -4,7 +4,7 @@
 - 판매자가 자동 등록 기준(엄격/보통/느슨)을 고름
 - 확신도가 기준보다 낮으면 후보 1~3 중에서 고르거나 직접 등록
 
-실행:  uv run streamlit run app_seller.py
+실행:  python -m streamlit run app_seller.py
 """
 import json
 import random
@@ -23,7 +23,7 @@ from torchvision import models, transforms
 # ─────────────────────────────────────────────
 ROOT = Path(__file__).resolve().parent
 EXP_DIR = ROOT / "results" / "experiments"          # ← 노트북의 EXP_DIR와 같은 경로로
-CALIB_PATH = ROOT / "results" / "calibration.json"  # ← 노트북 셀 46-1이 저장하는 파일
+CALIB_PATH = ROOT / "results" / "calibration.json"  # ← 07 노트북이 저장하는 파일
 FINAL_MEMBERS = ["fft_base", "fft_base_s1", "fft_base_s2"]
 IMG_SIZE = 224
 
@@ -145,8 +145,8 @@ st.markdown(
       .big-cat {font-size: 1.6rem; font-weight: 700;}
       .muted {color: #888; font-size: 0.9rem;}
       /* ② 기준 선택 버튼: 판매자 문구를 크게 */
-      div[class*="st-key-lvl_"] button {min-height: 96px; padding: 0.8rem 1rem; border-radius: 14px;}
-      div[class*="st-key-lvl_"] button p {font-size: 1.15rem; line-height: 1.5; white-space: normal;}
+      div[class*="st-key-lvl_"] button {min-height: 76px; padding: 0.6rem 1rem; margin-bottom: 0.2rem; border-radius: 14px;}
+      div[class*="st-key-lvl_"] button p {font-size: 1.05rem; line-height: 1.5; white-space: normal;}
     </style>
     """,
     unsafe_allow_html=True,
@@ -166,160 +166,157 @@ T = calib["T"]
 if not calib_ok:
     st.warning(
         "⚠️ `results/calibration.json`이 없어서 **임시 기준값**으로 동작 중이에요. "
-        "노트북 셀 46-1을 실행해 val로 정한 T와 기준값을 저장해 주세요."
+        "07 노트북을 실행해 val로 정한 T와 기준값을 저장해 주세요."
     )
 
-# ── STEP 1. 사진 올리기 ──
-st.subheader("① 상품 사진 올리기")
-mode = st.radio("방식", ["📤 사진 끌어다 놓기", "🗂️ 데모: val 사진에서 고르기"],
-                horizontal=True, label_visibility="collapsed")
+# ─────────────────────────────────────────────
+# 화면 구조: ① 사진 올리기 | ② 등록 방식 | ③ 결과  (가로 3칸)
+# ─────────────────────────────────────────────
+col1, col2, col3 = st.columns([1, 1, 1.7], gap="large")
 
-items = []   # (key, 표시 이름, PIL 이미지, 실제 라벨 또는 None)
-if mode.startswith("📤"):
-    files = st.file_uploader(
-        "사진을 이 영역으로 끌어다 놓거나 클릭해서 선택하세요 (여러 장 가능)",
-        type=["jpg", "jpeg", "png", "webp"],
-        accept_multiple_files=True,
-    )
-    for f in files or []:
-        img = ImageOps.exif_transpose(Image.open(f)).convert("RGB")   # 휴대폰 사진 회전 보정
-        items.append((f"{f.name}_{f.size}", f.name, img, None))
-else:
-    samples = load_val_samples()
-    if "demo_pick" not in st.session_state:
-        st.session_state.demo_pick = random.sample(range(len(samples)), 4)
-    c_a, c_b = st.columns([1, 3])
-    n_pick = c_a.number_input("장 수", 1, 12, 4)
-    if c_b.button("🎲 val 사진 무작위로 다시 뽑기"):
-        st.session_state.demo_pick = random.sample(range(len(samples)), int(n_pick))
-        st.session_state.decisions = {}
-    for i in st.session_state.demo_pick:
-        path, true_cls = samples[i]
-        img = Image.open(path).convert("RGB")
-        items.append((f"val_{i}", Path(path).name, img, true_cls))
+# ── ① 사진 올리기 ──
+with col1:
+    st.subheader("① 상품 사진 올리기")
+    mode = st.radio("방식", ["📤 사진 끌어다 놓기", "🗂️ 데모: val 사진에서 고르기"],
+                    label_visibility="collapsed")
 
-# ── STEP 2. 자동 등록 기준 고르기 ──
-st.subheader("② 어떻게 등록할까요?")
-levels = list(calib["levels"].keys())          # ["엄격", "보통", "느슨"]
-LEVEL_ICON = {"엄격": "🔍", "보통": "⚖️", "느슨": "⚡"}
-if "level" not in st.session_state:
-    st.session_state.level = "보통"
+    items = []   # (key, 표시 이름, PIL 이미지, 실제 라벨 또는 None)
+    if mode.startswith("📤"):
+        files = st.file_uploader(
+            "사진을 이 영역으로 끌어다 놓거나 클릭해서 선택하세요 (여러 장 가능)",
+            type=["jpg", "jpeg", "png", "webp"],
+            accept_multiple_files=True,
+        )
+        for f in files or []:
+            img = ImageOps.exif_transpose(Image.open(f)).convert("RGB")   # 휴대폰 사진 회전 보정
+            items.append((f"{f.name}_{f.size}", f.name, img, None))
+    else:
+        samples = load_val_samples()
+        if "demo_pick" not in st.session_state:
+            st.session_state.demo_pick = random.sample(range(len(samples)), 4)
+        n_pick = st.number_input("장 수", 1, 12, 4)
+        if st.button("🎲 val 사진 무작위로 다시 뽑기"):
+            st.session_state.demo_pick = random.sample(range(len(samples)), int(n_pick))
+            st.session_state.decisions = {}
+        for i in st.session_state.demo_pick:
+            path, true_cls = samples[i]
+            img = Image.open(path).convert("RGB")
+            items.append((f"val_{i}", Path(path).name, img, true_cls))
 
+# ── ② 등록 방식 ──
+with col2:
+    st.subheader("② 어떻게 등록할까요?")
+    levels = list(calib["levels"].keys())          # ["엄격", "보통", "느슨"]
+    LEVEL_ICON = {"엄격": "🔍", "보통": "⚖️", "느슨": "⚡"}
+    if "level" not in st.session_state:
+        st.session_state.level = "보통"
 
-def set_level(name):
-    st.session_state.level = name
+    def set_level(name):
+        st.session_state.level = name
 
+    for name in levels:
+        st.button(
+            f"{LEVEL_ICON.get(name, '')}  {LEVEL_DESC.get(name, name)}",
+            key=f"lvl_{levels.index(name)}",
+            type="primary" if st.session_state.level == name else "secondary",
+            on_click=set_level, args=(name,),
+            use_container_width=True,
+        )
+    level = st.session_state.level
+    info = calib["levels"][level]
+    thr = info["threshold"]
+    cov = info.get("coverage")
 
-lv_cols = st.columns(len(levels), gap="medium")
-for col, name in zip(lv_cols, levels):
-    col.button(
-        f"{LEVEL_ICON.get(name, '')}  {LEVEL_DESC.get(name, name)}",
-        key=f"lvl_{levels.index(name)}",
-        type="primary" if st.session_state.level == name else "secondary",
-        on_click=set_level, args=(name,),
-        use_container_width=True,
-    )
-level = st.session_state.level
+    m_a, m_b = st.columns(2)
+    m_a.metric("자동 등록 확신도", f"{thr:.0%} 이상")
+    m_b.metric("자동 처리 비율 (val)", f"{cov:.0%}" if cov is not None else "—")
+    st.caption(f"선택한 기준: {level} · 자동 등록분 목표 정확도 {info['target_acc']:.1%} · "
+               f"보정 온도 T = {T:.2f} (val로 정한 뒤 고정)")
 
-info = calib["levels"][level]
-thr = info["threshold"]
-cov = info.get("coverage")
-c1, c2, c3 = st.columns(3)
-c1.metric("자동 등록 확신도", f"{thr:.0%} 이상")
-c2.metric("자동 등록분 목표 정확도", f"{info['target_acc']:.1%}")
-c3.metric("자동 처리 비율 (val 기준)", f"{cov:.0%}" if cov is not None else "—")
-st.caption(f"선택한 기준: {level}  ·  보정 온도 T = {T:.2f} (val로 정한 뒤 고정)")
-
-if not items:
-    st.info("👆 사진을 올리면 여기에 결과가 나타나요.")
-    st.stop()
-
-# ── STEP 3. 결과 확인 ──
-st.divider()
-st.subheader("③ 카테고리 확인")
-
-N_COLS = 3                       # 한 줄에 카드 3개
+# ── ③ 결과 ──
 rows = []
-grid = None
-for idx, (key, fname, img, true_cls) in enumerate(items):
-    probs = predict(img, T)
-    ranked = sorted(zip(CLASSES_KO, probs), key=lambda t: t[1], reverse=True)
-    top_cls, top_p = ranked[0]
-    decision = st.session_state.decisions.get(key)
+with col3:
+    st.subheader("③ 카테고리 확인")
+    if not items:
+        st.info("👈 사진을 올리면 여기에 결과가 나타나요.")
 
-    if idx % N_COLS == 0:            # 3장마다 새 줄
-        grid = st.columns(N_COLS, gap="medium")
+    for key, fname, img, true_cls in items:
+        probs = predict(img, T)
+        ranked = sorted(zip(CLASSES_KO, probs), key=lambda t: t[1], reverse=True)
+        top_cls, top_p = ranked[0]
+        decision = st.session_state.decisions.get(key)
 
-    with grid[idx % N_COLS]:
         with st.container(border=True):
-            # 사진은 정사각형(흰 여백)으로 맞춰서 카드 높이를 비슷하게
-            st.image(pad_to_square(img, 400), use_container_width=True)
-            cap = fname if not true_cls else f"{fname} · (데모) 실제 라벨: {true_cls}"
-            st.markdown(f"<div class='muted'>{cap}</div>", unsafe_allow_html=True)
+            c_img, c_res = st.columns([1, 1.6], gap="medium")
+            c_img.image(pad_to_square(img, 400), use_container_width=True)
+            cap = fname if not true_cls else f"{fname}<br>(데모) 실제 라벨: {true_cls}"
+            c_img.markdown(f"<div class='muted'>{cap}</div>", unsafe_allow_html=True)
 
-            if decision:  # 판매자가 이미 고른 경우
-                cat = decision["category"]
-                st.success(f"✅ 등록 완료 · {decision['source']}")
-                st.markdown(f"<div class='big-cat'>{CLASS_ICON.get(cat, '🏷️')} {cat}</div>",
-                            unsafe_allow_html=True)
-                st.button("다시 고르기", key=f"undo_{key}", on_click=undo, args=(key,))
-                final_cat, source = cat, decision["source"]
+            with c_res:
+                if decision:  # 판매자가 이미 고른 경우
+                    cat = decision["category"]
+                    st.success(f"✅ 등록 완료 · {decision['source']}")
+                    st.markdown(f"<div class='big-cat'>{CLASS_ICON.get(cat, '🏷️')} {cat}</div>",
+                                unsafe_allow_html=True)
+                    st.button("다시 고르기", key=f"undo_{key}", on_click=undo, args=(key,))
+                    final_cat, source = cat, decision["source"]
 
-            elif top_p >= thr:  # 확신도 충분 → 자동 등록
-                st.success(f"🤖 자동 분류 · 확신도 {top_p:.0%}")
-                st.markdown(f"<div class='big-cat'>{CLASS_ICON[top_cls]} {top_cls}</div>",
-                            unsafe_allow_html=True)
-                with st.expander("카테고리가 틀렸나요?"):
-                    others = [c for c in CLASSES_KO if c != top_cls]
-                    fix = st.selectbox("올바른 카테고리", others, key=f"fix_{key}")
-                    st.button("이걸로 바꾸기", key=f"fixbtn_{key}",
-                              on_click=decide, args=(key, fix, "판매자 수정"))
-                final_cat, source = top_cls, "자동"
+                elif top_p >= thr:  # 확신도 충분 → 자동 등록
+                    st.success(f"🤖 자동 분류 · 확신도 {top_p:.0%}")
+                    st.markdown(f"<div class='big-cat'>{CLASS_ICON[top_cls]} {top_cls}</div>",
+                                unsafe_allow_html=True)
+                    with st.expander("카테고리가 틀렸나요?"):
+                        others = [c for c in CLASSES_KO if c != top_cls]
+                        fix = st.selectbox("올바른 카테고리", others, key=f"fix_{key}")
+                        st.button("이걸로 바꾸기", key=f"fixbtn_{key}",
+                                  on_click=decide, args=(key, fix, "판매자 수정"))
+                    final_cat, source = top_cls, "자동"
 
-            else:  # 확신도 부족 → 후보 3개 중 선택 (카드가 좁아서 세로로 쌓음)
-                st.warning(f"🤔 확신이 부족해요 ({top_p:.0%} < 기준 {thr:.0%})")
-                st.markdown("**이 상품은 어느 카테고리인가요?**")
-                for i, (cls, p) in enumerate(ranked[:3]):
-                    st.button(
-                        f"{CLASS_ICON[cls]} {cls}  ·  {p:.0%}",
-                        key=f"cand_{key}_{cls}",
-                        type="primary" if i == 0 else "secondary",
-                        on_click=decide, args=(key, cls, f"판매자 선택 (후보 {i + 1})"),
-                    )
-                with st.expander("목록에 없어요 → 직접 등록하기"):
-                    rest = [c for c, _ in ranked[3:]] + ["기타 (직접 입력)"]
-                    pick = st.selectbox("카테고리", rest, key=f"manual_{key}")
-                    if pick == "기타 (직접 입력)":
-                        pick = st.text_input("카테고리 이름", key=f"text_{key}",
-                                             placeholder="예: 점프수트").strip()
-                    st.button("직접 등록", key=f"manualbtn_{key}", disabled=not pick,
-                              on_click=decide, args=(key, pick, "직접 등록"))
-                final_cat, source = None, "대기"
+                else:  # 확신도 부족 → 후보 3개 중 선택
+                    st.warning(f"🤔 확신이 부족해요 ({top_p:.0%} < 기준 {thr:.0%})")
+                    st.markdown("**이 상품은 어느 카테고리인가요?**")
+                    for i, (cls, p) in enumerate(ranked[:3]):
+                        st.button(
+                            f"{CLASS_ICON[cls]} {cls}  ·  {p:.0%}",
+                            key=f"cand_{key}_{cls}",
+                            type="primary" if i == 0 else "secondary",
+                            on_click=decide, args=(key, cls, f"판매자 선택 (후보 {i + 1})"),
+                        )
+                    with st.expander("목록에 없어요 → 직접 등록하기"):
+                        rest = [c for c, _ in ranked[3:]] + ["기타 (직접 입력)"]
+                        pick = st.selectbox("카테고리", rest, key=f"manual_{key}")
+                        if pick == "기타 (직접 입력)":
+                            pick = st.text_input("카테고리 이름", key=f"text_{key}",
+                                                 placeholder="예: 점프수트").strip()
+                        st.button("직접 등록", key=f"manualbtn_{key}", disabled=not pick,
+                                  on_click=decide, args=(key, pick, "직접 등록"))
+                    final_cat, source = None, "대기"
 
-            with st.expander("모델이 본 확률 전체"):
-                for cls, p in ranked:
-                    st.progress(p, text=f"{cls} {p:.1%}")
+                with st.expander("모델이 본 확률 전체"):
+                    for cls, p in ranked:
+                        st.progress(p, text=f"{cls} {p:.1%}")
 
-    row = {"파일": fname, "카테고리": final_cat or "— (선택 대기)",
-           "결정 방식": source, "모델 1순위": top_cls, "확신도": round(top_p, 4)}
-    if true_cls:
-        row["실제 라벨"] = true_cls
-    rows.append(row)
+        row = {"파일": fname, "카테고리": final_cat or "— (선택 대기)",
+               "결정 방식": source, "모델 1순위": top_cls, "확신도": round(top_p, 4)}
+        if true_cls:
+            row["실제 라벨"] = true_cls
+        rows.append(row)
 
-# ── 요약 ──
-st.divider()
-st.subheader("📋 등록 요약")
-df = pd.DataFrame(rows)
-n_auto = (df["결정 방식"] == "자동").sum()
-n_wait = (df["결정 방식"] == "대기").sum()
-m1, m2, m3 = st.columns(3)
-m1.metric("전체", len(df))
-m2.metric("자동 등록", f"{n_auto}장", f"{n_auto / len(df):.0%}", delta_color="off")
-m3.metric("판매자 확인 대기", f"{n_wait}장")
-st.dataframe(df, use_container_width=True, hide_index=True)
+# ── 요약 (전체 폭) ──
+if rows:
+    st.divider()
+    st.subheader("📋 등록 요약")
+    df = pd.DataFrame(rows)
+    n_auto = (df["결정 방식"] == "자동").sum()
+    n_wait = (df["결정 방식"] == "대기").sum()
+    s1, s2, s3 = st.columns(3)
+    s1.metric("전체", len(df))
+    s2.metric("자동 등록", f"{n_auto}장", f"{n_auto / len(df):.0%}", delta_color="off")
+    s3.metric("판매자 확인 대기", f"{n_wait}장")
+    st.dataframe(df, use_container_width=True, hide_index=True)
 
-if n_wait == 0:
-    st.download_button("등록 결과 CSV 내려받기", df.to_csv(index=False).encode("utf-8-sig"),
-                       "registered_products.csv", "text/csv", type="primary")
-else:
-    st.caption("확인 대기 중인 사진을 모두 고르면 CSV를 내려받을 수 있어요.")
+    if n_wait == 0:
+        st.download_button("등록 결과 CSV 내려받기", df.to_csv(index=False).encode("utf-8-sig"),
+                           "registered_products.csv", "text/csv", type="primary")
+    else:
+        st.caption("확인 대기 중인 사진을 모두 고르면 CSV를 내려받을 수 있어요.")

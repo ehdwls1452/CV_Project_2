@@ -1,0 +1,22 @@
+{
+  "strategy": "feature_extraction",
+  "run_mode": "smoke",
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 64,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "max_epochs": 2,
+  "patience": 5,
+  "total_params": 11179077,
+  "trainable_params": 2565,
+  "best_epoch": 2,
+  "stopped_epoch": 2,
+  "best_val_macro_f1": 0.8419137097025056,
+  "best_val_acc": 0.8426248548199767,
+  "train_loss_at_best": 0.48046276638391194,
+  "val_loss_at_best": 0.4599672669802255,
+  "mean_epoch_sec": 19.96133542060852,
+  "total_time_min": 0.6667957107226054,
+  "device": "cuda"
+}

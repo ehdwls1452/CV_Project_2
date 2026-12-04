@@ -1,0 +1,27 @@
+{
+  "strategy": "feature_extraction_fc3",
+  "head": "fc3",
+  "hidden_dims": [
+    256,
+    128
+  ],
+  "run_mode": "full",
+  "seed": 42,
+  "img_size": 224,
+  "batch_size": 64,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "max_epochs": 30,
+  "patience": 5,
+  "total_params": 11341381,
+  "trainable_params": 164869,
+  "best_epoch": 11,
+  "stopped_epoch": 16,
+  "best_val_macro_f1": 0.8753365033092398,
+  "best_val_acc": 0.8745644599303136,
+  "train_loss_at_best": 0.1781800840669334,
+  "val_loss_at_best": 0.4236717270849474,
+  "mean_epoch_sec": 19.872566893696785,
+  "total_time_min": 5.304917871952057,
+  "device": "cuda"
+}
