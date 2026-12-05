@@ -1,0 +1,18 @@
+# torch/torchvision의 +cu128 빌드는 PyPI에 없으므로 PyTorch 인덱스를 함께 봅니다.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+pandas==3.1.2
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+# STEP 4: 지표 계산 (f1_score, precision_recall_fscore_support, confusion_matrix). 3장 노트 기준
+scikit-learn==1.9.1
+
+# CUDA 12.8 빌드 (RTX 5060은 cu128 이상 필요). 위 --extra-index-url 덕분에 pip install -r requirements.txt 한 번으로 설치됩니다.
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+# STEP 7: VLM 분석 (5장 2강: OpenAI Responses API + Pydantic Structured Outputs). 노트북에서만 실행
+openai==3.63.0
+pydantic==2.14.4
+# STEP 8 추가 분석: Val 변형 검사의 SLIC 슈퍼픽셀(무늬 의존도). 분석 전용, 증강에 쓰지 않음 (규칙.md)
+scikit-image==0.26.0

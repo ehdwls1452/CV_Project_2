@@ -1,0 +1,12 @@
+﻿no,image_id,tag,old,new,reason,reviewed_set,decision
+51,fashion_510738dddbaa900aae3624d3,other_garment,1,0,"다른 옷이 보이지 않음, 밑단까지 셔츠뿐",pack_random20 + #12 (21장),2026-12-04 사용자가 Claude 제안대로 처리하기로 함(블라인드: 정답·예측 미확인)
+364,fashion_775010efc6c57e5b0acc4699,other_garment,0,1,허리 위 회색 상의가 띠처럼 보임,pack_random20 + #12 (21장),2026-12-04 사용자가 Claude 제안대로 처리하기로 함(블라인드: 정답·예측 미확인)
+210,fashion_9bd590ce18d430b1b0447119,other_garment,0,1,바지 위로 내려온 흰 상의가 보임,pack_random20 + #12 (21장),2026-12-04 사용자가 Claude 제안대로 처리하기로 함(블라인드: 정답·예측 미확인)
+383,fashion_5454b3a1c67f15320fc3bf96,other_garment,0,1,허리 위 검은 띠가 상의로 보임(애매),pack_random20 + #12 (21장),2026-12-04 사용자가 Claude 제안대로 처리하기로 함(블라인드: 정답·예측 미확인)
+12,fashion_db4545c0a8b38630cfe0af0c,worn,0,0,유지: 피부가 보이지 않아 고스트 마네킹에 가까움,pack_random20 + #12 (21장),2026-12-04 사용자가 Claude 제안대로 처리하기로 함(블라인드: 정답·예측 미확인)
+46,fashion_28d2b20b8362983054254ac1,other_garment,0,1,상단에 검은 긴소매 상의의 팔이 분명히 보임,other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"
+110,fashion_7358ee5db2e7b03a5998ef36,other_garment,0,1,니트 코트·스카프 안에 흰 스웨터가 넓게 보임,other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"
+115,fashion_a541659b45c442f17a9638d6,other_garment,0,1,스커트 위 양옆으로 흰 긴소매 상의가 보임(#364와 같은 경우),other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"
+180,fashion_f45405d56408cc4a59fd4724,other_garment,0,1,스커트 위에 무늬 블라우스가 분명히 보임,other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"
+363,fashion_67d600a76b971ae6c9a00f97,other_garment,0,1,가죽 재킷 안에 파란 상의가 분명히 보임,other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"
+249,fashion_259752356f3f0a565164e2b2,other_garment,1,0,흰 플리스 외에 다른 옷이 보이지 않음,other_garment 애매 표시 62행,"2026-12-04 사용자가 62행 재확인 후 계산 지시, Claude 판단으로 반영(블라인드)"

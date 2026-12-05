@@ -1,0 +1,87 @@
+틀린 run 수 k 분포 (Val 1,722장): {0: 1486, 1: 97, 2: 48, 3: 20, 4: 29, 5: 18, 6: 24}
+run별 오답 수: {'laptop_s42': 101, 'laptop_s43': 103, 'laptop_s44': 98, 'desktop_s42': 100, 'desktop_s43': 99, 'desktop_s44': 102}
+
+[늘 틀림 vs 일부만 틀림]
+| group | n | maj_share_mean | all_same_wrong_class | mean_top1_wrong | share_conf>=0.95_in_all_wrong_runs | in_step6_label_cand(44) | in_step7_vlm(38) | in_step7_ambiguous(4) | has_other_photo | other_photo_mean_k | other_photo_all_right(k=0) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| always | 24 | 0.951 | 0.792 | 0.938 | 0.375 | 16 | 9 | 2 | 21 | 2.095 | 11 |
+| some | 212 | 0.959 | 0.896 | 0.809 | 0.137 | 28 | 20 | 2 | 188 | 1.005 | 120 |
+
+[혼동 쌍 always] (정답 → 다수 예측)
+| group | true | maj_pred_name | n | share |
+|---|---|---|---|---|
+| always | jacket | top | 6 | 0.250 |
+| always | top | dress | 4 | 0.167 |
+| always | top | jacket | 4 | 0.167 |
+| always | dress | top | 3 | 0.125 |
+| always | pants | skirt | 3 | 0.125 |
+| always | dress | jacket | 1 | 0.042 |
+| always | dress | skirt | 1 | 0.042 |
+| always | jacket | skirt | 1 | 0.042 |
+| always | top | skirt | 1 | 0.042 |
+
+[혼동 쌍 some] (정답 → 다수 예측)
+| group | true | maj_pred_name | n | share |
+|---|---|---|---|---|
+| some | jacket | top | 51 | 0.241 |
+| some | top | jacket | 35 | 0.165 |
+| some | pants | skirt | 26 | 0.123 |
+| some | top | dress | 26 | 0.123 |
+| some | dress | top | 15 | 0.071 |
+| some | skirt | dress | 12 | 0.057 |
+| some | skirt | pants | 12 | 0.057 |
+| some | jacket | dress | 8 | 0.038 |
+| some | dress | skirt | 6 | 0.028 |
+| some | dress | jacket | 5 | 0.024 |
+
+[태그: 데스크탑 s42 오답 안에서]
+                      cut_mean  cut_count  worn_mean  worn_count  other_garment_mean  other_garment_count  bg_complex_mean  bg_complex_count
+grp                                                                                                                                         
+always                   0.542         24      0.542          24               0.208                   24            0.042                24
+d42_wrong_not_always     0.434         76      0.618          76               0.303                   76            0.000                76
+
+[클래스별 cut 비율 (데스크탑 s42 오답 안)]
+         mean                       count                     
+grp    always d42_wrong_not_always always d42_wrong_not_always
+true                                                          
+dress   1.000                0.200    5.0                 10.0
+jacket  0.286                0.286    7.0                 21.0
+pants   1.000                0.571    3.0                 14.0
+skirt     NaN                0.750    NaN                  4.0
+top     0.333                0.519    9.0                 27.0
+
+[늘 틀림 subcategory 상위]
+subcategory
+shirts                        5
+casual_jackets                4
+prom_and_formal_dresses       3
+blouses                       2
+skinny_pants                  2
+waistcoats_and_gilets         2
+wide-leg_and_palazzo_pants    1
+casual_and_day_dresses        1
+gowns                         1
+long_sleeved_tops             1
+
+[늘 틀림 중 STEP 7 VLM 대상과 밑단]
+                                 step7_vid    true maj_pred_name       step7_hem  step7_ambiguous
+image_id                                                                                         
+fashion_1b2ba6d8ea8a09550df207bf       v30     top         dress  ankle_or_below             True
+fashion_1f39f6d5b72e2594063a08b2       v16   pants         skirt     not_visible            False
+fashion_3ca1b0cc4e0c7834fb36fdae       v32     top         skirt     not_visible            False
+fashion_462a68ee8905ac702e0cfe1d       v00   dress           top     not_visible            False
+fashion_4f6b71400d51cdd7c7b3e970       v09  jacket           top     hip_to_knee            False
+fashion_7f1963ae604c66e7bf963d12       v08  jacket         skirt     not_visible            False
+fashion_9c7c68da442c6581ced7f172       v01   dress           top     not_visible            False
+fashion_d89af7bb9b694c561208feb2       v31     top         dress     hip_to_knee             True
+fashion_ed3940a65d182f6b6da284bf       v03   dress        jacket    waist_to_hip            False
+
+[STEP 7 모호 4장의 k]
+                                  k  vid
+image_id                                
+fashion_1b2ba6d8ea8a09550df207bf  6  v30
+fashion_d43d7b1f0ec68ebed92879fd  2  v21
+fashion_d4d00174493930cf2be9aa52  5  v10
+fashion_d89af7bb9b694c561208feb2  6  v31
+
+[STEP 6 라벨 오류 후보 44장의 k 분포] {1: 1, 2: 7, 3: 3, 4: 4, 5: 13, 6: 16}

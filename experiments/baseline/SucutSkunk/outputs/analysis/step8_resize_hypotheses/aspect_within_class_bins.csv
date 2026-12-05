@@ -1,0 +1,16 @@
+class,bin,n,aspect_min,aspect_max,err_transfer_full_laptop,wrong_transfer_full_laptop,err_transfer_full_square_laptop,wrong_transfer_full_square_laptop
+dress,low,116,0.227,0.406,0.0,0,0.0,0
+dress,mid,116,0.407,0.49,0.034,4,0.052,6
+dress,high,114,0.492,0.818,0.096,11,0.114,13
+jacket,low,114,0.318,0.641,0.061,7,0.07,8
+jacket,mid,110,0.643,0.745,0.091,10,0.073,8
+jacket,high,107,0.747,1.2,0.131,14,0.112,12
+pants,low,117,0.247,0.375,0.026,3,0.017,2
+pants,mid,110,0.378,0.443,0.018,2,0.009,1
+pants,high,113,0.444,0.971,0.08,9,0.08,9
+skirt,low,121,0.312,0.569,0.033,4,0.033,4
+skirt,mid,120,0.57,0.716,0.017,2,0.017,2
+skirt,high,121,0.716,2.038,0.033,4,0.017,2
+top,low,115,0.414,0.643,0.13,15,0.104,12
+top,mid,114,0.643,0.763,0.061,7,0.035,4
+top,high,114,0.764,1.648,0.079,9,0.14,16

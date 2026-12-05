@@ -1,0 +1,74 @@
+Train 클래스별 중앙값
+         aspect  brightness
+class                     
+dress    0.435     133.848
+jacket   0.688     113.697
+pants    0.409     121.219
+skirt    0.635     119.307
+top      0.711     156.151
+
+[aspect] 클래스 안 3구간 오류율
+  class  bin   n  aspect_min  aspect_max  err_transfer_full_laptop  wrong_transfer_full_laptop  err_transfer_full_square_laptop  wrong_transfer_full_square_laptop
+ dress  low 116       0.227       0.406                     0.000                           0                            0.000                                  0
+ dress  mid 116       0.407       0.490                     0.034                           4                            0.052                                  6
+ dress high 114       0.492       0.818                     0.096                          11                            0.114                                 13
+jacket  low 114       0.318       0.641                     0.061                           7                            0.070                                  8
+jacket  mid 110       0.643       0.745                     0.091                          10                            0.073                                  8
+jacket high 107       0.747       1.200                     0.131                          14                            0.112                                 12
+ pants  low 117       0.247       0.375                     0.026                           3                            0.017                                  2
+ pants  mid 110       0.378       0.443                     0.018                           2                            0.009                                  1
+ pants high 113       0.444       0.971                     0.080                           9                            0.080                                  9
+ skirt  low 121       0.312       0.569                     0.033                           4                            0.033                                  4
+ skirt  mid 120       0.570       0.716                     0.017                           2                            0.017                                  2
+ skirt high 121       0.716       2.038                     0.033                           4                            0.017                                  2
+   top  low 115       0.414       0.643                     0.130                          15                            0.104                                 12
+   top  mid 114       0.643       0.763                     0.061                           7                            0.035                                  4
+   top high 114       0.764       1.648                     0.079                           9                            0.140                                 16
+
+[brightness] 클래스 안 3구간 오류율
+  class  bin   n  brightness_min  brightness_max  err_transfer_full_laptop  wrong_transfer_full_laptop  err_transfer_full_square_laptop  wrong_transfer_full_square_laptop
+ dress  low 116          51.180         110.057                     0.034                           4                            0.060                                  7
+ dress  mid 115         110.060         164.708                     0.043                           5                            0.035                                  4
+ dress high 115         165.821         242.658                     0.052                           6                            0.070                                  8
+jacket  low 111          41.707          90.893                     0.063                           7                            0.063                                  7
+jacket  mid 110          90.970         130.493                     0.073                           8                            0.073                                  8
+jacket high 110         132.283         244.227                     0.145                          16                            0.118                                 13
+ pants  low 114          25.571         105.540                     0.070                           8                            0.070                                  8
+ pants  mid 113         105.591         151.814                     0.018                           2                            0.018                                  2
+ pants high 113         152.055         247.163                     0.035                           4                            0.018                                  2
+ skirt  low 121          36.397          95.680                     0.017                           2                            0.017                                  2
+ skirt  mid 120          96.156         160.298                     0.033                           4                            0.008                                  1
+ skirt high 121         160.578         239.022                     0.033                           4                            0.041                                  5
+   top  low 115          34.539         132.217                     0.130                          15                            0.139                                 16
+   top  mid 114         132.567         190.961                     0.079                           9                            0.079                                  9
+   top high 114         191.400         245.113                     0.061                           7                            0.061                                  7
+
+[예측 클래스 쪽으로 가까운 비율]
+       attr                         run  wrong_n  wrong_closer_to_pred  correct_n  correct_closer_to_top2 (baseline)
+    aspect        transfer_full_laptop      101                 0.525       1621                              0.298
+    aspect transfer_full_square_laptop       99                 0.404       1623                              0.281
+brightness        transfer_full_laptop      101                 0.515       1621                              0.445
+brightness transfer_full_square_laptop       99                 0.586       1623                              0.389
+
+[저대비 < 15.0]
+        group    n  err_transfer_full_laptop  wrong_transfer_full_laptop  err_transfer_full_square_laptop  wrong_transfer_full_square_laptop
+low_contrast   15                     0.200                           3                            0.200                                  3
+     all_val 1722                     0.059                         101                            0.057                                 99
+                        image_id                subcategory  brightness  contrast  pred_transfer_full_laptop  pred_transfer_full_square_laptop class
+fashion_1f39f6d5b72e2594063a08b2               skinny_pants        25.8       5.3                          3                                 3 pants
+fashion_339c35182c9e43f749dfdb5b               skinny_pants        25.6       3.1                          3                                 2 pants
+fashion_5ed8cbea3b35b45e10425788           cocktail_dresses       242.7      14.1                          0                                 0 dress
+fashion_65093153befea9223f28ccd1 wide-leg_and_palazzo_pants       222.7      11.6                          3                                 3 pants
+fashion_903f908695b498d43d978b28     mini_and_short_dresses       234.6      14.9                          0                                 4 dress
+fashion_9103e01f434078ed63a11829                maxi_skirts       221.1      13.7                          3                                 3 skirt
+fashion_9bd590ce18d430b1b0447119               skinny_pants       247.2      12.9                          2                                 2 pants
+fashion_ac6cd0a6e9d1266b5360a31d                   t-shirts       235.5      11.8                          4                                 4   top
+fashion_c281291c6864a94672839320                mini_skirts       226.9      10.9                          3                                 3 skirt
+fashion_c2cdefde32f6a16ec3d9c672                     shirts       243.7      12.0                          4                                 4   top
+fashion_dec440659037ce9a405180ab          mid_length_skirts       239.0       7.5                          3                                 3 skirt
+fashion_dff4050b3e6726cb207009d8          long_sleeved_tops       242.6      10.3                          4                                 4   top
+fashion_ecc19028ad8ea54a0047c4c7                     shirts       245.1       8.3                          4                                 4   top
+fashion_ed86c15475ac0e0f5338d25f     casual_and_day_dresses       239.5      14.5                          0                                 0 dress
+fashion_f71146e2ff22fa1d9c80b187      maxi_and_long_dresses       223.1      14.4                          0                                 0 dress
+
+→ C:\project2\outputs\analysis\step8_resize_hypotheses

@@ -1,0 +1,7 @@
+run,seed,gpu,best_epoch,val_macro_f1,val_acc,f1_ep16_30_mean,conv_epoch,wrong,trainable_params,train_sec_per_epoch_excl_first,dress_f1,jacket_f1,pants_f1,skirt_f1,top_f1,group
+20261204-112616_transfer_full_desktop,42,NVIDIA GeForce RTX 4070 SUPER,30,0.9415,0.9419,0.9296,4,100,11179077,7.8198,0.9484,0.928,0.9685,0.9611,0.9016,full@desktop
+20261204-162755_transfer_full_s43_desktop,43,NVIDIA GeForce RTX 4070 SUPER,17,0.9424,0.9425,0.9314,12,99,11179077,8.1088,0.9539,0.9401,0.964,0.9435,0.9107,full@desktop
+20261204-163312_transfer_full_s44_desktop,44,NVIDIA GeForce RTX 4070 SUPER,30,0.9402,0.9408,0.932,6,102,11179077,7.8237,0.9518,0.9133,0.9778,0.9712,0.8866,full@desktop
+20261204-112107_transfer_partial_desktop,42,NVIDIA GeForce RTX 4070 SUPER,15,0.9333,0.9338,0.923,4,114,8396293,7.8678,0.9434,0.9146,0.9647,0.9551,0.8889,partial@desktop
+20261204-163818_transfer_partial_s43_desktop,43,NVIDIA GeForce RTX 4070 SUPER,29,0.9371,0.9373,0.9281,6,108,8396293,8.4687,0.9478,0.9226,0.9682,0.9493,0.8977,partial@desktop
+20261204-164346_transfer_partial_s44_desktop,44,NVIDIA GeForce RTX 4070 SUPER,18,0.941,0.9413,0.9288,4,101,8396293,8.762,0.9525,0.9277,0.9713,0.9561,0.8972,partial@desktop

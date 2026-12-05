@@ -1,0 +1,11 @@
+A,B,A_wrong,B_wrong,both_wrong,only_A,only_B
+scratch_base@desktop,transfer_fe@desktop,188,205,80,108,125
+scratch_base@desktop,transfer_partial@desktop,188,114,56,132,58
+scratch_base@desktop,transfer_full@desktop,188,100,56,132,44
+scratch_base@desktop,scratch_base@laptop,188,195,123,65,72
+transfer_fe@desktop,transfer_partial@desktop,205,114,71,134,43
+transfer_fe@desktop,transfer_full@desktop,205,100,62,143,38
+transfer_fe@desktop,scratch_base@laptop,205,195,81,124,114
+transfer_partial@desktop,transfer_full@desktop,114,100,58,56,42
+transfer_partial@desktop,scratch_base@laptop,114,195,59,55,136
+transfer_full@desktop,scratch_base@laptop,100,195,60,40,135

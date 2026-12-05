@@ -1,0 +1,24 @@
+{
+  "name": "transfer_full_rotgray_s44",
+  "mode": "transfer",
+  "train_scope": "full",
+  "epochs": 30,
+  "batch_size": 32,
+  "optimizer": "adam",
+  "lr": 0.001,
+  "backbone_lr": 0.0001,
+  "weight_decay": 0.0,
+  "seed": 44,
+  "num_workers": 4,
+  "aug": {
+    "hflip_p": 0.5,
+    "color_jitter": {
+      "brightness": 0.1,
+      "contrast": 0.1,
+      "saturation": 0.1,
+      "hue": 0.0
+    },
+    "rotation_deg": 10,
+    "grayscale_p": 0.1
+  }
+}

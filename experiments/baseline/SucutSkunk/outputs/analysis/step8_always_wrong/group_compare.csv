@@ -1,0 +1,3 @@
+group,n,maj_share_mean,all_same_wrong_class,mean_top1_wrong,share_conf>=0.95_in_all_wrong_runs,in_step6_label_cand(44),in_step7_vlm(38),in_step7_ambiguous(4),has_other_photo,other_photo_mean_k,other_photo_all_right(k=0)
+always,24,0.9514,0.7917,0.9378,0.3750,16,9,2,21,2.0952,11
+some,212,0.9594,0.8962,0.8092,0.1368,28,20,2,188,1.0053,120

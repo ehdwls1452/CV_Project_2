@@ -1,0 +1,91 @@
+{
+  "best_epoch": 20,
+  "val": {
+    "accuracy": 0.9413472706155633,
+    "macro_f1": 0.9408595904648296,
+    "per_class": {
+      "dress": {
+        "precision": 0.9482758620689655,
+        "recall": 0.953757225433526,
+        "f1": 0.9510086455331412,
+        "support": 346
+      },
+      "jacket": {
+        "precision": 0.9512987012987013,
+        "recall": 0.8851963746223565,
+        "f1": 0.917057902973396,
+        "support": 331
+      },
+      "pants": {
+        "precision": 0.982089552238806,
+        "recall": 0.9676470588235294,
+        "f1": 0.9748148148148148,
+        "support": 340
+      },
+      "skirt": {
+        "precision": 0.9444444444444444,
+        "recall": 0.9861878453038674,
+        "f1": 0.9648648648648649,
+        "support": 362
+      },
+      "top": {
+        "precision": 0.8838526912181303,
+        "recall": 0.9096209912536443,
+        "f1": 0.896551724137931,
+        "support": 343
+      }
+    },
+    "confusion_matrix": [
+      [
+        330,
+        4,
+        0,
+        1,
+        11
+      ],
+      [
+        3,
+        293,
+        1,
+        5,
+        29
+      ],
+      [
+        1,
+        0,
+        329,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        357,
+        1
+      ],
+      [
+        14,
+        11,
+        1,
+        5,
+        312
+      ]
+    ]
+  },
+  "last_epoch_val_macro_f1": 0.9334298379636448,
+  "time": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "total_sec": 463.269636800047,
+    "train_sec_per_epoch_mean": 14.032711386672842,
+    "train_sec_per_epoch_mean_excl_first": 13.517711289660555,
+    "val_sec_per_epoch_mean": 1.3993199466494843,
+    "peak_gpu_mem_mb": 893.9228515625
+  },
+  "trainable_params": 11179077,
+  "bn_running_mean_unchanged": {
+    "bn1": false,
+    "layer3.1.bn2": false,
+    "layer4.1.bn2": false
+  }
+}

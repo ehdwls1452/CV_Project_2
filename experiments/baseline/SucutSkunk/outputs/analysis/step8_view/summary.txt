@@ -1,0 +1,66 @@
+## 공통 20장 일치율
+3명 모두 일치 1.00 (20/20), A-B 1.00, A-C 1.00, B-C 1.00, 3명 모두 다름 0장
+| no | A | B | C | majority |
+|---|---|---|---|---|
+| 0 | front | front | front | front |
+| 1 | front | front | front | front |
+| 2 | front | front | front | front |
+| 3 | front | front | front | front |
+| 4 | front | front | front | front |
+| 5 | front | front | front | front |
+| 6 | front | front | front | front |
+| 7 | front | front | front | front |
+| 8 | front | front | front | front |
+| 9 | front | front | front | front |
+| 10 | front | front | front | front |
+| 11 | front | front | front | front |
+| 12 | front | front | front | front |
+| 13 | back | back | back | back |
+| 14 | side | side | side | side |
+| 15 | front | front | front | front |
+| 16 | front | front | front | front |
+| 17 | front | front | front | front |
+| 18 | front | front | front | front |
+| 19 | detail | detail | detail | detail |
+
+## 클래스 × 시점 (전체 태그)
+to_other_rate: jacket 행은 jacket→top, top 행은 top→jacket 예측 비율(6 run 평균)
+| cls | view | n | n_unsure | mean_err_6run | all6_wrong_rate | n_all6_wrong | to_other_rate |
+|---|---|---|---|---|---|---|---|
+| jacket | front | 260 | 10 | 0.0577 | 0.0115 | 3 | 0.0500 |
+| jacket | back | 54 | 8 | 0.1389 | 0.0370 | 2 | 0.1389 |
+| jacket | side | 8 | 4 | 0.1875 | 0.1250 | 1 | 0.1667 |
+| jacket | detail | 9 | 2 | 0.3519 | 0.1111 | 1 | 0.0926 |
+| top | front | 236 | 16 | 0.0975 | 0.0254 | 6 | 0.0572 |
+| top | back | 85 | 32 | 0.0686 | 0.0118 | 1 | 0.0353 |
+| top | side | 7 | 2 | 0.2619 | 0.0000 | 0 | 0.1905 |
+| top | detail | 15 | 3 | 0.3000 | 0.1333 | 2 | 0.0333 |
+
+## 클래스 × 시점 (unsure 제외)
+| cls | view | n | n_unsure | mean_err_6run | all6_wrong_rate | n_all6_wrong | to_other_rate |
+|---|---|---|---|---|---|---|---|
+| jacket | front | 250 | 0 | 0.0560 | 0.0120 | 3 | 0.0487 |
+| jacket | back | 46 | 0 | 0.1232 | 0.0217 | 1 | 0.1232 |
+| jacket | side | 4 | 0 | 0.0833 | 0.0000 | 0 | 0.0417 |
+| jacket | detail | 7 | 0 | 0.4048 | 0.1429 | 1 | 0.0952 |
+| top | front | 220 | 0 | 0.0985 | 0.0273 | 6 | 0.0614 |
+| top | back | 53 | 0 | 0.0535 | 0.0000 | 0 | 0.0346 |
+| top | side | 5 | 0 | 0.2333 | 0.0000 | 0 | 0.2333 |
+| top | detail | 12 | 0 | 0.3472 | 0.1667 | 2 | 0.0139 |
+
+## 클래스 전체
+| cls | n | mean_err_6run | all6_wrong_rate | to_other_rate |
+|---|---|---|---|---|
+| jacket | 331 | 0.0821 | 0.0211 | 0.0685 |
+| top | 343 | 0.1025 | 0.0262 | 0.0534 |
+
+## 6 run 모두 틀린 사진의 시점 구성
+| cls | view | n_all6 |
+|---|---|---|
+| jacket | back | 2 |
+| jacket | detail | 1 |
+| jacket | front | 3 |
+| jacket | side | 1 |
+| top | back | 1 |
+| top | detail | 2 |
+| top | front | 6 |

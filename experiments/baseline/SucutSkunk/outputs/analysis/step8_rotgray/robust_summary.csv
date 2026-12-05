@@ -1,0 +1,15 @@
+variant,base_f1,new_f1,base_d,new_d,n_seed_smaller,all3_smaller,group
+none,0.9412,0.9356,0.0,0.0,0,False,-
+bright_-0.4,0.924,0.9183,-0.0173,-0.0173,2,False,-
+bright_-0.2,0.9361,0.9292,-0.0052,-0.0064,1,False,-
+bright_+0.2,0.9215,0.915,-0.0198,-0.0206,2,False,-
+bright_+0.4,0.8924,0.8889,-0.0489,-0.0467,1,False,not_trained
+hflip,0.937,0.9299,-0.0042,-0.0057,1,False,-
+crop_0.85,0.9074,0.9038,-0.0339,-0.0318,2,False,not_trained
+rot_-10,0.8906,0.9283,-0.0506,-0.0073,3,True,trained
+rot_-5,0.9226,0.9332,-0.0187,-0.0023,3,True,trained
+rot_+5,0.9197,0.9327,-0.0216,-0.0029,3,True,trained
+rot_+10,0.8955,0.9291,-0.0458,-0.0065,3,True,trained
+gray,0.8851,0.9168,-0.0562,-0.0188,3,True,trained
+slic_coarse,0.8322,0.8112,-0.1091,-0.1243,1,False,not_trained
+slic_fine,0.9021,0.8956,-0.0392,-0.04,1,False,not_trained

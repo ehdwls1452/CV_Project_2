@@ -1,0 +1,24 @@
+## 공통 20장 일치율
+3명 모두 일치 1.00 (20/20), A-B 1.00, A-C 1.00, B-C 1.00, 3명 모두 다름 0장
+| no | A | B | C | majority |
+|---|---|---|---|---|
+| 0 | front | front | front | front |
+| 1 | front | front | front | front |
+| 2 | front | front | front | front |
+| 3 | front | front | front | front |
+| 4 | front | front | front | front |
+| 5 | front | front | front | front |
+| 6 | front | front | front | front |
+| 7 | front | front | front | front |
+| 8 | front | front | front | front |
+| 9 | front | front | front | front |
+| 10 | front | front | front | front |
+| 11 | front | front | front | front |
+| 12 | front | front | front | front |
+| 13 | back | back | back | back |
+| 14 | side | side | side | side |
+| 15 | front | front | front | front |
+| 16 | front | front | front | front |
+| 17 | front | front | front | front |
+| 18 | front | front | front | front |
+| 19 | detail | detail | detail | detail |

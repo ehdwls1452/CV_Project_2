@@ -1,0 +1,9 @@
+attr,run,cut,wrong_n,wrong_closer_to_pred,correct_tagged_n,correct_closer_to_top2 (weighted baseline)
+aspect,scratch_base_laptop,0,126,0.619,151,0.264
+aspect,scratch_base_laptop,1,69,0.565,39,0.2
+aspect,transfer_full_desktop,0,54,0.519,223,0.23
+aspect,transfer_full_desktop,1,46,0.457,62,0.275
+brightness,scratch_base_laptop,0,126,0.54,151,0.429
+brightness,scratch_base_laptop,1,69,0.478,39,0.317
+brightness,transfer_full_desktop,0,54,0.519,223,0.393
+brightness,transfer_full_desktop,1,46,0.652,62,0.391
