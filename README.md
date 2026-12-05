@@ -53,7 +53,7 @@ project/
 ├── eda_outputs/                    # metadata_clean.csv 등 EDA 결과
 ├── experiments/                    # 실험별 history.csv·summary.json·val_predictions.csv (best.pt 제외)
 ├── figures/                        # README 그림
-├── reports/                        # 자세한 의사결정 과정 설명
+├── reports/                        # 의사결정 과정 상세 설명
 └── fashion_dataset/                # 원본 데이터 (저장소에 포함하지 않음, 직접 준비)
 ```
 
