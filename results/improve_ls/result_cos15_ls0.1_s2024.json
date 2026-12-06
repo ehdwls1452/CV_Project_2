@@ -1,0 +1,26 @@
+{
+  "experiment": "cos15_ls0.1",
+  "seed": 2024,
+  "config": {
+    "strategy": "full_ft",
+    "resize": "pad",
+    "img_size": 224,
+    "aug": "none",
+    "data_frac": 1.0,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "scheduler": "cosine",
+    "t_max": 15,
+    "label_smoothing": 0.1
+  },
+  "max_epochs": 30,
+  "patience": 7,
+  "stop_epoch": 15,
+  "train_images": 8523,
+  "best_epoch": 8,
+  "best_val_f1": 0.9486339505525011,
+  "best_val_acc": 0.9488966318234611,
+  "sec_per_epoch": 20.692715695926122,
+  "time_to_best_min": 2.7590287594568164,
+  "total_min": 5.369264459609985
+}

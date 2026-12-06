@@ -1,0 +1,26 @@
+{
+  "experiment": "ls0.1",
+  "seed": 7,
+  "config": {
+    "strategy": "full_ft",
+    "resize": "pad",
+    "img_size": 224,
+    "aug": "none",
+    "data_frac": 1.0,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "scheduler": "none",
+    "t_max": 30,
+    "label_smoothing": 0.1
+  },
+  "max_epochs": 30,
+  "patience": 7,
+  "stop_epoch": 19,
+  "train_images": 8523,
+  "best_epoch": 12,
+  "best_val_f1": 0.9444173293450506,
+  "best_val_acc": 0.9448315911730546,
+  "sec_per_epoch": 19.812727597024704,
+  "time_to_best_min": 3.962545519404941,
+  "total_min": 6.275720405578613
+}

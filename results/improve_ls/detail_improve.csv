@@ -1,0 +1,5 @@
+experiment,F1_dress,F1_jacket,F1_pants,F1_skirt,F1_top,jacket→top,top→jacket,top→dress,dress→top,pants→skirt,skirt→pants
+base,0.959,0.913,0.969,0.966,0.89,33,17,8,12,9,8
+lr_cosine15,0.956,0.927,0.969,0.962,0.908,19,19,10,11,14,5
+ls0.1,0.961,0.93,0.973,0.958,0.907,21,17,9,10,14,3
+cos15_ls0.1,0.958,0.921,0.968,0.961,0.9,25,17,11,10,16,2

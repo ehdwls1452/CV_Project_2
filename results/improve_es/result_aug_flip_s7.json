@@ -1,0 +1,24 @@
+{
+  "experiment": "aug_flip",
+  "seed": 7,
+  "config": {
+    "strategy": "full_ft",
+    "resize": "pad",
+    "img_size": 224,
+    "aug": "flip",
+    "data_frac": 1.0,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001,
+    "scheduler": "none"
+  },
+  "max_epochs": 30,
+  "patience": 7,
+  "stop_epoch": 15,
+  "train_images": 8523,
+  "best_epoch": 8,
+  "best_val_f1": 0.9348680535729802,
+  "best_val_acc": 0.9349593495934959,
+  "sec_per_epoch": 27.508876698357717,
+  "time_to_best_min": 3.6678502264476958,
+  "total_min": 6.858759498596191
+}
