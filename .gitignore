@@ -1,10 +1,23 @@
-data/
-*.jpg
-*.csv.zip
-*.pth
-*.pt
-models/
-.venv/
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+
+fashion_dataset/
+fashion_dataset.zip
+
+# 학습된 모델 가중치 (파일 하나에 약 45MB, 실험마다 생성)
+checkpoints/
+
+# 파이썬·주피터 임시 파일
 __pycache__/
 .ipynb_checkpoints/
-.env
+.venv/
