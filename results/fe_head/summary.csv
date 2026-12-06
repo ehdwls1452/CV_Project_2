@@ -1,4 +1,0 @@
-head,trainable_params,best_epoch,stopped_epoch,sec_per_epoch,total_min,min_val_loss_epoch,val_loss_rise,train_loss@best,val_loss@best,val_acc@best,val_macro_f1,f1_vs_fc1
-fc1,2565,8,13,20.0,4.3,13,0.0,0.3303,0.3904,0.8647,0.8652,0.0
-fc2,132613,11,16,19.5,5.2,5,0.0802,0.1953,0.3802,0.8833,0.883,0.0178
-fc3,164869,11,16,19.9,5.3,5,0.1619,0.1782,0.4237,0.8746,0.8753,0.0101

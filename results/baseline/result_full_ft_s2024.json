@@ -1,0 +1,23 @@
+{
+  "strategy": "full_ft",
+  "seed": 2024,
+  "epochs": 30,
+  "best_epoch": 12,
+  "best_val_f1": 0.9356623089548555,
+  "best_val_acc": 0.9355400696864111,
+  "sec_per_epoch": 20.688657379150392,
+  "time_to_best_min": 4.137731475830078,
+  "total_min": 10.351139696439107,
+  "trainable_params": 11179077,
+  "trainable_ratio": 1.0,
+  "first_batch_loss": 1.869652509689331,
+  "config": {
+    "strategy": "full_ft",
+    "resize": "pad",
+    "img_size": 224,
+    "aug": "none",
+    "data_frac": 1.0,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001
+  }
+}
