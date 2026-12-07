@@ -1,0 +1,200 @@
+You are describing a fashion product photo for an error-analysis study.
+
+Task: Fill in every field of the schema using ONLY what is directly visible in the image.
+
+Rules:
+- Do not guess. If a field cannot be determined from the image, answer "unknown".
+- "dominant_garment" is the garment that occupies the largest area of the image.
+- "hem_position" refers to the dominant garment, relative to the wearer's body. If there is no body, estimate from the garment's own proportions only when clear; otherwise "unknown". If the hem is outside the image, use "not_visible".
+- "cut_off_parts" lists parts of the dominant garment that are cut by the image border. Use ["none"] if the whole garment is visible.
+- Do not infer brand, material, or price.
+- "notes": at most one short sentence, or null.
+
+
+# schema
+{
+ "description": "5장 2강 2-1 초안 + STEP 6 혼동 쌍(top↔jacket, pants→skirt, top↔dress)에 맞춘 필드.",
+ "properties": {
+  "visible_garments": {
+   "description": "이미지에 보이는 의류 종류 전부",
+   "items": {
+    "enum": [
+     "dress",
+     "jacket",
+     "pants",
+     "skirt",
+     "top",
+     "other",
+     "unknown"
+    ],
+    "type": "string"
+   },
+   "title": "Visible Garments",
+   "type": "array"
+  },
+  "dominant_garment": {
+   "description": "화면에서 면적이 가장 큰 의류",
+   "enum": [
+    "dress",
+    "jacket",
+    "pants",
+    "skirt",
+    "top",
+    "other",
+    "unknown"
+   ],
+   "title": "Dominant Garment",
+   "type": "string"
+  },
+  "worn_by_person": {
+   "enum": [
+    "yes",
+    "no",
+    "unknown"
+   ],
+   "title": "Worn By Person",
+   "type": "string"
+  },
+  "hem_position": {
+   "description": "가장 큰 의류의 밑단 위치(사람 몸 기준)",
+   "enum": [
+    "above_waist",
+    "waist_to_hip",
+    "hip_to_knee",
+    "knee_to_ankle",
+    "ankle_or_below",
+    "not_visible",
+    "unknown"
+   ],
+   "title": "Hem Position",
+   "type": "string"
+  },
+  "legs_separated": {
+   "description": "하의가 두 다리로 나뉘어 있는지",
+   "enum": [
+    "yes",
+    "no",
+    "not_applicable",
+    "unknown"
+   ],
+   "title": "Legs Separated",
+   "type": "string"
+  },
+  "leg_width": {
+   "enum": [
+    "narrow",
+    "regular",
+    "wide",
+    "not_applicable",
+    "unknown"
+   ],
+   "title": "Leg Width",
+   "type": "string"
+  },
+  "front_opening": {
+   "description": "앞이 열리는 구조(지퍼·단추 여밈, 열린 앞판)",
+   "enum": [
+    "yes",
+    "no",
+    "unknown"
+   ],
+   "title": "Front Opening",
+   "type": "string"
+  },
+  "collar_or_lapel": {
+   "enum": [
+    "yes",
+    "no",
+    "unknown"
+   ],
+   "title": "Collar Or Lapel",
+   "type": "string"
+  },
+  "layered_over_other": {
+   "description": "가장 큰 의류가 다른 옷 위에 겹쳐 입혀져 있는지",
+   "enum": [
+    "yes",
+    "no",
+    "unknown"
+   ],
+   "title": "Layered Over Other",
+   "type": "string"
+  },
+  "sleeves": {
+   "enum": [
+    "none",
+    "short",
+    "long",
+    "unknown"
+   ],
+   "title": "Sleeves",
+   "type": "string"
+  },
+  "cut_off_parts": {
+   "description": "이미지 경계에서 잘려 보이지 않는 의류 부위",
+   "items": {
+    "enum": [
+     "neckline",
+     "shoulders",
+     "sleeves",
+     "waist",
+     "hem",
+     "none",
+     "unknown"
+    ],
+    "type": "string"
+   },
+   "title": "Cut Off Parts",
+   "type": "array"
+  },
+  "background": {
+   "enum": [
+    "plain_light",
+    "plain_dark",
+    "scene",
+    "unknown"
+   ],
+   "title": "Background",
+   "type": "string"
+  },
+  "image_quality": {
+   "enum": [
+    "clear",
+    "blurry_or_low_res",
+    "unknown"
+   ],
+   "title": "Image Quality",
+   "type": "string"
+  },
+  "notes": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "description": "기타 관찰 한 문장 이내",
+   "title": "Notes"
+  }
+ },
+ "required": [
+  "visible_garments",
+  "dominant_garment",
+  "worn_by_person",
+  "hem_position",
+  "legs_separated",
+  "leg_width",
+  "front_opening",
+  "collar_or_lapel",
+  "layered_over_other",
+  "sleeves",
+  "cut_off_parts",
+  "background",
+  "image_quality"
+ ],
+ "title": "GarmentObservation",
+ "type": "object"
+}

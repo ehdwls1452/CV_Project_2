@@ -1,0 +1,7 @@
+label,run,device,seed,best_epoch,macro_f1,val_loss_best,val_nll_from_preds,val_loss_min,val_loss_min_epoch,val_loss_last,val_loss_16_30_mean,train_loss_last,gap_acc_best,gap_acc_last,gap_loss_best,gap_loss_last,ece15,n_wrong,n_wrong_conf95,mean_conf_wrong,mean_conf_right
+full_s42,20261204-141933_transfer_full_laptop,laptop,42,14,0.9410,0.2377,0.2377,0.2320,5,0.3801,0.3228,0.0138,0.0468,0.0669,0.2028,0.3662,0.0336,101,36,0.8219,0.9825
+rg_s42,20261204-192854_transfer_full_rotgray_laptop,laptop,42,29,0.9349,0.3603,0.3603,0.2309,3,0.3290,0.3506,0.0348,0.0571,0.0654,0.3389,0.2942,0.0429,112,53,0.8522,0.9842
+full_s43,20261204-162739_transfer_full_s43_laptop,laptop,43,9,0.9398,0.2516,0.2516,0.2294,2,0.3882,0.3341,0.0142,0.0480,0.0739,0.2169,0.3740,0.0366,103,42,0.8409,0.9822
+rg_s43,20261204-193648_transfer_full_rotgray_s43_laptop,laptop,43,24,0.9332,0.3053,0.3053,0.2481,3,0.3189,0.3342,0.0236,0.0569,0.0589,0.2757,0.2954,0.0419,115,49,0.8306,0.9842
+full_s44,20261204-164320_transfer_full_s44_laptop,laptop,44,20,0.9429,0.2626,0.2626,0.2180,1,0.3412,0.3281,0.0240,0.0508,0.0632,0.2446,0.3172,0.0378,98,52,0.8684,0.9877
+rg_s44,20261204-194443_transfer_full_rotgray_s44_laptop,laptop,44,24,0.9387,0.3009,0.3009,0.2299,2,0.3378,0.3369,0.0190,0.0501,0.0599,0.2662,0.3188,0.0356,105,48,0.8455,0.9802

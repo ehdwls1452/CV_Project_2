@@ -1,0 +1,8 @@
+,best_val_f1,best_val_f1,best_val_acc,best_val_acc,best_epoch,best_epoch,sec_per_epoch,sec_per_epoch,time_to_best_min,time_to_best_min,total_min,total_min,trainable_ratio
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,
+strategy,,,,,,,,,,,,,
+scratch,0.7762,,0.7776,,2.0,,23.9906,,0.7997,,0.801,,1.0
+fe,0.8593,,0.86,,2.0,,11.2387,,0.3746,,0.3765,,0.0002
+fe_mlp,0.8649,,0.8647,,1.0,,11.8986,,0.1983,,0.3975,,0.0117
+partial_ft,0.9199,,0.9204,,1.0,,13.4958,,0.2249,,0.4509,,0.7511
+full_ft,0.9166,,0.917,,2.0,,21.0342,,0.7011,,0.703,,1.0

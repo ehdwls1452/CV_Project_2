@@ -1,0 +1,16 @@
+image_id,target_id,subcategory,brightness,contrast,pred_scratch_base_laptop,pred_transfer_full_desktop,class
+fashion_1f39f6d5b72e2594063a08b2,2,skinny_pants,25.81,5.32,3,3,pants
+fashion_339c35182c9e43f749dfdb5b,2,skinny_pants,25.57,3.13,0,0,pants
+fashion_5ed8cbea3b35b45e10425788,0,cocktail_dresses,242.66,14.13,0,3,dress
+fashion_65093153befea9223f28ccd1,2,wide-leg_and_palazzo_pants,222.72,11.65,0,3,pants
+fashion_903f908695b498d43d978b28,0,mini_and_short_dresses,234.64,14.92,0,4,dress
+fashion_9103e01f434078ed63a11829,3,maxi_skirts,221.08,13.69,3,3,skirt
+fashion_9bd590ce18d430b1b0447119,2,skinny_pants,247.16,12.86,3,2,pants
+fashion_ac6cd0a6e9d1266b5360a31d,4,t-shirts,235.49,11.79,4,4,top
+fashion_c281291c6864a94672839320,3,mini_skirts,226.92,10.91,3,0,skirt
+fashion_c2cdefde32f6a16ec3d9c672,4,shirts,243.69,12.02,4,4,top
+fashion_dec440659037ce9a405180ab,3,mid_length_skirts,239.02,7.51,3,3,skirt
+fashion_dff4050b3e6726cb207009d8,4,long_sleeved_tops,242.55,10.28,4,4,top
+fashion_ecc19028ad8ea54a0047c4c7,4,shirts,245.11,8.3,4,4,top
+fashion_ed86c15475ac0e0f5338d25f,0,casual_and_day_dresses,239.45,14.46,0,0,dress
+fashion_f71146e2ff22fa1d9c80b187,0,maxi_and_long_dresses,223.07,14.35,0,0,dress

@@ -1,0 +1,7 @@
+label,run,device,seed,best_epoch,macro_f1,val_loss_best,val_nll_from_preds,val_loss_min,val_loss_min_epoch,val_loss_last,val_loss_16_30_mean,train_loss_last,gap_acc_best,gap_acc_last,gap_loss_best,gap_loss_last,ece15,n_wrong,n_wrong_conf95,mean_conf_wrong,mean_conf_right
+full_s42,20261204-112616_transfer_full_desktop,desktop,42,30,0.9415,0.2832,0.2832,0.2303,1,0.2832,0.3364,0.0147,0.0536,0.0536,0.2686,0.2686,0.0370,100,44,0.8489,0.9851
+ls_s42,20261204-192911_transfer_full_ls_desktop,desktop,42,11,0.9472,0.2454,0.2454,0.2347,9,0.2910,0.2615,0.4020,0.0521,0.0707,-0.1595,-0.1111,0.0857,90,2,0.6551,0.8738
+full_s43,20261204-162755_transfer_full_s43_desktop,desktop,43,17,0.9424,0.2612,0.2612,0.2230,2,0.3565,0.3177,0.0091,0.0502,0.0637,0.2372,0.3474,0.0371,99,45,0.8444,0.9828
+ls_s43,20261204-193359_transfer_full_ls_s43_desktop,desktop,43,17,0.9469,0.2446,0.2446,0.2379,7,0.2502,0.2566,0.3949,0.0490,0.0575,-0.1688,-0.1447,0.0771,91,1,0.6716,0.8818
+full_s44,20261204-163312_transfer_full_s44_desktop,desktop,44,30,0.9402,0.3437,0.3437,0.2127,1,0.3437,0.3310,0.0163,0.0528,0.0528,0.3274,0.3274,0.0460,102,56,0.8952,0.9869
+ls_s44,20261204-193847_transfer_full_ls_s44_desktop,desktop,44,24,0.9452,0.2336,0.2336,0.2319,25,0.2761,0.2575,0.3956,0.0541,0.0668,-0.1640,-0.1196,0.0663,94,0,0.6859,0.8926

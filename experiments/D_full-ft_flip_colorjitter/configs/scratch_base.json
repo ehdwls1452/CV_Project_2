@@ -1,0 +1,12 @@
+{
+  "name": "scratch_base",
+  "mode": "scratch",
+  "epochs": 30,
+  "batch_size": 32,
+  "optimizer": "adam",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "seed": 42,
+  "num_workers": 4,
+  "aug": null
+}

@@ -1,0 +1,5 @@
+attr,run,wrong_n,wrong_closer_to_pred,correct_n,correct_closer_to_top2 (baseline)
+aspect,transfer_full_laptop,101,0.525,1621,0.298
+aspect,transfer_full_square_laptop,99,0.404,1623,0.281
+brightness,transfer_full_laptop,101,0.515,1621,0.445
+brightness,transfer_full_square_laptop,99,0.586,1623,0.389

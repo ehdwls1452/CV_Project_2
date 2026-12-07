@@ -1,0 +1,91 @@
+{
+  "best_epoch": 27,
+  "val": {
+    "accuracy": 0.9372822299651568,
+    "macro_f1": 0.9368970428295219,
+    "per_class": {
+      "dress": {
+        "precision": 0.9327731092436975,
+        "recall": 0.9624277456647399,
+        "f1": 0.9473684210526315,
+        "support": 346
+      },
+      "jacket": {
+        "precision": 0.9451612903225807,
+        "recall": 0.8851963746223565,
+        "f1": 0.9141965678627145,
+        "support": 331
+      },
+      "pants": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9647058823529412,
+        "f1": 0.9704142011834319,
+        "support": 340
+      },
+      "skirt": {
+        "precision": 0.9561643835616438,
+        "recall": 0.9640883977900553,
+        "f1": 0.9601100412654745,
+        "support": 362
+      },
+      "top": {
+        "precision": 0.8785310734463276,
+        "recall": 0.9067055393586005,
+        "f1": 0.8923959827833573,
+        "support": 343
+      }
+    },
+    "confusion_matrix": [
+      [
+        333,
+        1,
+        0,
+        3,
+        9
+      ],
+      [
+        4,
+        293,
+        1,
+        1,
+        32
+      ],
+      [
+        1,
+        1,
+        328,
+        10,
+        0
+      ],
+      [
+        4,
+        0,
+        7,
+        349,
+        2
+      ],
+      [
+        15,
+        15,
+        0,
+        2,
+        311
+      ]
+    ]
+  },
+  "last_epoch_val_macro_f1": 0.9352870419582773,
+  "time": {
+    "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+    "total_sec": 306.07808630005457,
+    "train_sec_per_epoch_mean": 8.64998957667655,
+    "train_sec_per_epoch_mean_excl_first": 7.9876348379405275,
+    "val_sec_per_epoch_mean": 1.544122159993276,
+    "peak_gpu_mem_mb": 860.29833984375
+  },
+  "trainable_params": 11179077,
+  "bn_running_mean_unchanged": {
+    "bn1": false,
+    "layer3.1.bn2": false,
+    "layer4.1.bn2": false
+  }
+}

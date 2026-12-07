@@ -1,0 +1,23 @@
+{
+  "strategy": "fe_mlp",
+  "seed": 42,
+  "epochs": 30,
+  "best_epoch": 12,
+  "best_val_f1": 0.8840267239256647,
+  "best_val_acc": 0.883855981416957,
+  "sec_per_epoch": 11.39169527689616,
+  "time_to_best_min": 2.278339055379232,
+  "total_min": 5.701506300767263,
+  "trainable_params": 132613,
+  "trainable_ratio": 0.011726194555281686,
+  "first_batch_loss": 1.5809729099273682,
+  "config": {
+    "strategy": "fe_mlp",
+    "resize": "pad",
+    "img_size": 224,
+    "aug": "none",
+    "data_frac": 1.0,
+    "lr_backbone": 0.0001,
+    "lr_head": 0.001
+  }
+}

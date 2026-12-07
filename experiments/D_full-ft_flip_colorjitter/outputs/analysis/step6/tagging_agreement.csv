@@ -1,0 +1,5 @@
+tag,AB,AC,BC,all_three
+bg_complex,1.0,1.0,1.0,1.0
+cut,0.85,0.95,0.9,0.85
+other_garment,0.9,0.9,1.0,0.9
+worn,0.9,0.9,1.0,0.9

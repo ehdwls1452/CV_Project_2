@@ -1,0 +1,6 @@
+strategy,top→jacket,jacket→top,top→dress,dress→top,pants→skirt,skirt→pants,전체 오분류,주요 3쌍 비중
+scratch,27,69,21,22,27,0,236,0.703
+fe,25,39,10,35,25,6,206,0.68
+fe_mlp,18,39,10,34,26,8,200,0.675
+partial_ft,33,14,15,10,16,1,119,0.748
+full_ft,16,22,15,6,10,4,100,0.73

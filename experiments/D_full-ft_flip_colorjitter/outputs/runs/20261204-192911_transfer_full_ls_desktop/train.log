@@ -1,0 +1,33 @@
+2026-12-04 19:29:11,417 run=20261204-192911_transfer_full_ls_desktop gpu=NVIDIA GeForce RTX 4070 SUPER trainable=11,179,077 train=8523 val=1722
+2026-12-04 19:29:54,013 ep   1 | train loss 0.6794 acc 0.8706 | val loss 0.3042 acc 0.9141 F1 0.9140 | 24.9s+17.7s *best
+2026-12-04 19:30:02,236 ep   2 | train loss 0.5316 acc 0.9493 | val loss 0.2814 acc 0.9187 F1 0.9184 | 7.4s+0.8s *best
+2026-12-04 19:30:10,458 ep   3 | train loss 0.4837 acc 0.9727 | val loss 0.2590 acc 0.9332 F1 0.9323 | 7.4s+0.8s *best
+2026-12-04 19:30:18,651 ep   4 | train loss 0.4583 acc 0.9845 | val loss 0.2535 acc 0.9315 F1 0.9315 | 7.4s+0.8s
+2026-12-04 19:30:26,889 ep   5 | train loss 0.4446 acc 0.9898 | val loss 0.2452 acc 0.9373 F1 0.9367 | 7.4s+0.8s *best
+2026-12-04 19:30:35,099 ep   6 | train loss 0.4298 acc 0.9944 | val loss 0.2524 acc 0.9332 F1 0.9324 | 7.4s+0.8s
+2026-12-04 19:30:43,357 ep   7 | train loss 0.4195 acc 0.9972 | val loss 0.2388 acc 0.9413 F1 0.9411 | 7.4s+0.8s *best
+2026-12-04 19:30:51,540 ep   8 | train loss 0.4188 acc 0.9968 | val loss 0.2474 acc 0.9396 F1 0.9395 | 7.4s+0.8s
+2026-12-04 19:30:59,776 ep   9 | train loss 0.4118 acc 0.9994 | val loss 0.2347 acc 0.9448 F1 0.9447 | 7.4s+0.8s *best
+2026-12-04 19:31:07,972 ep  10 | train loss 0.4106 acc 0.9986 | val loss 0.2555 acc 0.9390 F1 0.9385 | 7.4s+0.8s
+2026-12-04 19:31:16,220 ep  11 | train loss 0.4049 acc 0.9999 | val loss 0.2454 acc 0.9477 F1 0.9472 | 7.5s+0.8s *best
+2026-12-04 19:31:24,439 ep  12 | train loss 0.4025 acc 0.9999 | val loss 0.2467 acc 0.9384 F1 0.9383 | 7.5s+0.8s
+2026-12-04 19:31:32,643 ep  13 | train loss 0.3998 acc 0.9999 | val loss 0.2434 acc 0.9384 F1 0.9380 | 7.4s+0.8s
+2026-12-04 19:31:40,864 ep  14 | train loss 0.3991 acc 0.9999 | val loss 0.2635 acc 0.9326 F1 0.9323 | 7.5s+0.8s
+2026-12-04 19:31:49,068 ep  15 | train loss 0.4026 acc 0.9994 | val loss 0.2931 acc 0.9193 F1 0.9185 | 7.4s+0.8s
+2026-12-04 19:31:57,280 ep  16 | train loss 0.4384 acc 0.9880 | val loss 0.3056 acc 0.9164 F1 0.9151 | 7.4s+0.8s
+2026-12-04 19:32:05,486 ep  17 | train loss 0.4260 acc 0.9934 | val loss 0.2441 acc 0.9344 F1 0.9341 | 7.4s+0.8s
+2026-12-04 19:32:13,712 ep  18 | train loss 0.4077 acc 0.9979 | val loss 0.2466 acc 0.9355 F1 0.9351 | 7.5s+0.8s
+2026-12-04 19:32:21,927 ep  19 | train loss 0.4034 acc 0.9984 | val loss 0.2817 acc 0.9286 F1 0.9286 | 7.5s+0.8s
+2026-12-04 19:32:30,137 ep  20 | train loss 0.3990 acc 0.9994 | val loss 0.2463 acc 0.9419 F1 0.9419 | 7.4s+0.8s
+2026-12-04 19:32:38,374 ep  21 | train loss 0.3989 acc 0.9989 | val loss 0.2606 acc 0.9413 F1 0.9413 | 7.4s+0.8s
+2026-12-04 19:32:46,563 ep  22 | train loss 0.3957 acc 0.9998 | val loss 0.2498 acc 0.9384 F1 0.9384 | 7.4s+0.8s
+2026-12-04 19:32:54,792 ep  23 | train loss 0.3982 acc 0.9991 | val loss 0.2539 acc 0.9379 F1 0.9376 | 7.5s+0.8s
+2026-12-04 19:33:02,984 ep  24 | train loss 0.3955 acc 0.9998 | val loss 0.2530 acc 0.9355 F1 0.9350 | 7.4s+0.8s
+2026-12-04 19:33:11,159 ep  25 | train loss 0.4029 acc 0.9979 | val loss 0.2823 acc 0.9286 F1 0.9280 | 7.4s+0.8s
+2026-12-04 19:33:19,386 ep  26 | train loss 0.4182 acc 0.9925 | val loss 0.2627 acc 0.9257 F1 0.9247 | 7.5s+0.8s
+2026-12-04 19:33:27,604 ep  27 | train loss 0.4065 acc 0.9966 | val loss 0.2592 acc 0.9361 F1 0.9361 | 7.4s+0.8s
+2026-12-04 19:33:35,825 ep  28 | train loss 0.3982 acc 0.9988 | val loss 0.2457 acc 0.9379 F1 0.9378 | 7.5s+0.8s
+2026-12-04 19:33:44,018 ep  29 | train loss 0.3979 acc 0.9989 | val loss 0.2403 acc 0.9425 F1 0.9422 | 7.4s+0.7s
+2026-12-04 19:33:52,241 ep  30 | train loss 0.4020 acc 0.9969 | val loss 0.2910 acc 0.9262 F1 0.9261 | 7.4s+0.8s
+2026-12-04 19:33:52,247 BN running_mean unchanged after training: {'bn1': False, 'layer3.1.bn2': False, 'layer4.1.bn2': False}
+2026-12-04 19:33:52,495 done: best ep 11 val macroF1 0.9472 acc 0.9477 | total 4.7 min | out=C:\project2_desktop\outputs\runs\20261204-192911_transfer_full_ls_desktop

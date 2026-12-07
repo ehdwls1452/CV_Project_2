@@ -1,0 +1,26 @@
+{
+  "final_model": "base_seed_ensemble",
+  "members": [
+    {
+      "seed": 42,
+      "weight": "models\\improve_es\\base_s42.pt",
+      "sha256": "cc3f37264cc40a951ac94490d4421e64451d7bb6184c348a803af8f34440227c"
+    },
+    {
+      "seed": 7,
+      "weight": "models\\improve_es\\base_s7.pt",
+      "sha256": "32b9efeb35e04a5ee4b656b45d40bcfab5a327c2a939802b75e3e5ead05e2b2f"
+    },
+    {
+      "seed": 2024,
+      "weight": "models\\improve_es\\base_s2024.pt",
+      "sha256": "7f3f82cf4af39efb9a44d981592597e1936ea6533f2c37fa76ee8da5956ceeb8"
+    }
+  ],
+  "combine": "softmax 확률 평균 → argmax",
+  "preprocess": "pad (흰색 패딩) → 224, ImageNet 정규화, 증강 없음",
+  "train_config": "full_ft, Adam backbone 1e-4 / fc 1e-3, 학습률 고정, 최대 30 epoch, Early Stopping(Val Macro F1, patience 7), batch 32",
+  "val_ensemble_macro_f1": 0.9533,
+  "decided_on": "val",
+  "fixed_at": "2026-12-06T17:54:04"
+}

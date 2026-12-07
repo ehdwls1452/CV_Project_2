@@ -1,0 +1,9 @@
+﻿cls,view,n,n_unsure,mean_err_6run,all6_wrong_rate,n_all6_wrong,to_other_rate
+jacket,front,250,0,0.056,0.012,3,0.0487
+jacket,back,46,0,0.1232,0.0217,1,0.1232
+jacket,side,4,0,0.0833,0.0,0,0.0417
+jacket,detail,7,0,0.4048,0.1429,1,0.0952
+top,front,220,0,0.0985,0.0273,6,0.0614
+top,back,53,0,0.0535,0.0,0,0.0346
+top,side,5,0,0.2333,0.0,0,0.2333
+top,detail,12,0,0.3472,0.1667,2,0.0139

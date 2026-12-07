@@ -1,0 +1,12 @@
+run=20261204-141933_transfer_full_laptop best_epoch=14 n_per_group=8
+prob check max |diff| = 0.0025
+
+                          cam_mass_in_pad        pad_share_canvas        cam_center_y       
+                                     mean    std             mean    std         mean    std
+group       is_pred_class                                                                   
+jacket ok   True                    0.150  0.086            0.395  0.138        0.457  0.099
+jacket->top False                   0.131  0.095            0.218  0.167        0.354  0.175
+            True                    0.117  0.099            0.218  0.167        0.478  0.096
+top ok      True                    0.134  0.073            0.324  0.139        0.432  0.104
+top->jacket False                   0.166  0.104            0.321  0.166        0.449  0.174
+            True                    0.131  0.084            0.321  0.166        0.429  0.061

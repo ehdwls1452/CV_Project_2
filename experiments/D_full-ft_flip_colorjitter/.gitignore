@@ -1,0 +1,43 @@
+# 데이터셋 (원본 이미지 재배포 금지, 대용량)
+fashion_dataset/
+
+# 학습 산출물 (대용량)
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# 데이터셋 사진이 들어간 그림 (이미지 그리드, 오분류 사례, VLM 입력). Public 저장소 재배포 방지
+outputs/samples/
+# 실험 폴더 안의 사진 그리드: outputs/runs/<run_id>/samples/ 에 .jpg로 저장 (지표·곡선·CM은 .png/.json으로 커밋)
+outputs/runs/*/samples/
+outputs/runs/**/*.jpg
+outputs/runs/**/*.jpeg
+wandb/
+/runs/
+
+# 비밀 정보 (VLM API 키 등)
+.env
+.env.*
+!.env.example
+
+# Claude Code 개인 설정
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+# 가상환경 백업 (예: 데스크탑 .venv_py312_backup, baseline 재현용 보관)
+.venv*/
+venv/
+.ipynb_checkpoints/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 시간 측정·스모크 테스트 run
+outputs/timing/

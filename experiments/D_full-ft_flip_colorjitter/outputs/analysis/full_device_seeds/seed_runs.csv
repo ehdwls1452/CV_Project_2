@@ -1,0 +1,7 @@
+run,seed,gpu,best_epoch,val_macro_f1,val_acc,f1_ep16_30_mean,conv_epoch,wrong,trainable_params,train_sec_per_epoch_excl_first,dress_f1,jacket_f1,pants_f1,skirt_f1,top_f1,group
+20261204-141933_transfer_full_laptop,42,NVIDIA GeForce RTX 5060 Laptop GPU,14,0.941,0.9413,0.9333,5,101,11179077,13.1725,0.9511,0.9174,0.9731,0.9604,0.903,full@laptop
+20261204-162739_transfer_full_s43_laptop,43,NVIDIA GeForce RTX 5060 Laptop GPU,9,0.9398,0.9402,0.9312,9,103,11179077,13.5251,0.9496,0.9163,0.9716,0.9647,0.8967,full@laptop
+20261204-164320_transfer_full_s44_laptop,44,NVIDIA GeForce RTX 5060 Laptop GPU,20,0.9429,0.9431,0.9308,10,98,11179077,13.5944,0.9461,0.9323,0.976,0.9593,0.9009,full@laptop
+20261204-112616_transfer_full_desktop,42,NVIDIA GeForce RTX 4070 SUPER,30,0.9415,0.9419,0.9296,4,100,11179077,7.8198,0.9484,0.928,0.9685,0.9611,0.9016,full@desktop
+20261204-162755_transfer_full_s43_desktop,43,NVIDIA GeForce RTX 4070 SUPER,17,0.9424,0.9425,0.9314,12,99,11179077,8.1088,0.9539,0.9401,0.964,0.9435,0.9107,full@desktop
+20261204-163312_transfer_full_s44_desktop,44,NVIDIA GeForce RTX 4070 SUPER,30,0.9402,0.9408,0.932,6,102,11179077,7.8237,0.9518,0.9133,0.9778,0.9712,0.8866,full@desktop
