@@ -1,0 +1,4 @@
+쌍,정방향,역방향,양방향 합,전체 오류 중 비율
+jacket ↔ top,jacket→top 33,top→jacket 33,66,0.412
+top ↔ dress,top→dress 8,dress→top 27,35,0.219
+pants ↔ skirt,pants→skirt 10,skirt→pants 9,19,0.119
