@@ -1,9 +1,0 @@
-{
-  "tag": "smoke_stage2",
-  "img_size": 320,
-  "lr": 3e-05,
-  "best_epoch": 1,
-  "best_val_macro_f1": 0.96,
-  "epochs_run": 1,
-  "total_min": 1.1
-}

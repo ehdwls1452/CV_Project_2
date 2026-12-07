@@ -1,17 +1,24 @@
-# 데이터: 재배포 조건 + 용량 문제로 업로드하지 않음 (README에 다운로드 방법 안내)
-data/
-
-# 모델 가중치 (용량 큼)
-*.pt
-*.pth
-
-# 가상환경 / 캐시
-.venv/
+# Python-generated files
 __pycache__/
-.ipynb_checkpoints/
-.DS_Store
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
 
-# API 키 (절대 업로드 금지)
+# Virtual environments
+.venv
 .env
 
-*.zip
+
+fashion_dataset/
+fashion_dataset.zip
+ood_data/
+
+# 학습된 모델 가중치 (파일 하나에 약 45MB, 실험마다 생성)
+checkpoints/
+
+# 파이썬·주피터 임시 파일
+__pycache__/
+.ipynb_checkpoints/
+.venv/

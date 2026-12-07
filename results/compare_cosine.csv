@@ -1,7 +1,0 @@
-전략,설정,best_epoch,Val Macro F1,실행 epoch
-Full FT,lr 1e-4 고정,1,0.9317,6
-Full FT,lr 3e-5 고정,6,0.9358,11
-Full FT,lr 1e-4 + Cosine,14,0.9441,15
-Partial FT,lr 1e-4 고정,4,0.9343,9
-Partial FT,lr 3e-5 고정,14,0.9378,19
-Partial FT,lr 1e-4 + Cosine,7,0.933,12
